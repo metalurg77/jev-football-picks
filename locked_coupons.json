@@ -1,15 +1,203 @@
 {
-  "generated_at": "2026-11-28T14:01:24",
+  "generated_at": "2026-11-29T08:01:12",
   "summary": {
-    "total": 903,
+    "total": 930,
     "win": 72,
     "loss": 717,
-    "unsettled": 114,
-    "TOP3": 302,
-    "TOP4": 306,
-    "TOP5": 295
+    "unsettled": 141,
+    "TOP3": 313,
+    "TOP4": 315,
+    "TOP5": 302
   },
   "publications": [
+    {
+      "publication_id": "PUB_20261129_080107",
+      "published_at": "2026-11-29T08:01:07",
+      "source_generated_at": "2026-11-29T08:01:04",
+      "coupon_count": 30,
+      "items": [
+        {
+          "league": "B1",
+          "variant": "TOP3",
+          "lock_id": "20261129_080030_B1_TOP3_07784695",
+          "composition_fingerprint": "077846952f4dd43a13b26c1b"
+        },
+        {
+          "league": "B1",
+          "variant": "TOP4",
+          "lock_id": "20261129_080030_B1_TOP4_17e866cc",
+          "composition_fingerprint": "17e866cc5b63aab8a276c646"
+        },
+        {
+          "league": "D1",
+          "variant": "TOP3",
+          "lock_id": "20261129_080030_D1_TOP3_72a23744",
+          "composition_fingerprint": "72a237440b6a2ac659f5f605"
+        },
+        {
+          "league": "D2",
+          "variant": "TOP3",
+          "lock_id": "20261129_080030_D2_TOP3_eb54ec74",
+          "composition_fingerprint": "eb54ec740d1bff2878237b40"
+        },
+        {
+          "league": "E0",
+          "variant": "TOP3",
+          "lock_id": "20261128_080049_E0_TOP3_987e5115",
+          "composition_fingerprint": "987e5115aad284affbadebc8"
+        },
+        {
+          "league": "E0",
+          "variant": "TOP4",
+          "lock_id": "20261129_080030_E0_TOP4_17dd0c44",
+          "composition_fingerprint": "17dd0c44c80f0dc2007bc1fb"
+        },
+        {
+          "league": "E0",
+          "variant": "TOP5",
+          "lock_id": "20261129_080030_E0_TOP5_52555dd4",
+          "composition_fingerprint": "52555dd4194e748e25b66d1d"
+        },
+        {
+          "league": "F1",
+          "variant": "TOP3",
+          "lock_id": "20261129_080030_F1_TOP3_9c2c7d74",
+          "composition_fingerprint": "9c2c7d74f99688a115205fa2"
+        },
+        {
+          "league": "G1",
+          "variant": "TOP3",
+          "lock_id": "20261129_080030_G1_TOP3_2ad9f7f4",
+          "composition_fingerprint": "2ad9f7f4a05c90e781c7c857"
+        },
+        {
+          "league": "G1",
+          "variant": "TOP4",
+          "lock_id": "20261129_080030_G1_TOP4_d50988dd",
+          "composition_fingerprint": "d50988ddc8795d9e48f53a4f"
+        },
+        {
+          "league": "I1",
+          "variant": "TOP3",
+          "lock_id": "20261129_080030_I1_TOP3_27517907",
+          "composition_fingerprint": "27517907818f3cffaf3b848a"
+        },
+        {
+          "league": "I1",
+          "variant": "TOP4",
+          "lock_id": "20261129_080030_I1_TOP4_d93df5b7",
+          "composition_fingerprint": "d93df5b7b515484fedc4c2ab"
+        },
+        {
+          "league": "I1",
+          "variant": "TOP5",
+          "lock_id": "20261129_080030_I1_TOP5_b10284ea",
+          "composition_fingerprint": "b10284eafa2a0c344e1df7ac"
+        },
+        {
+          "league": "I2",
+          "variant": "TOP3",
+          "lock_id": "20261129_080030_I2_TOP3_da7d989e",
+          "composition_fingerprint": "da7d989eb5dfb26c80072660"
+        },
+        {
+          "league": "I2",
+          "variant": "TOP4",
+          "lock_id": "20261129_080030_I2_TOP4_d179ed40",
+          "composition_fingerprint": "d179ed4048454781a85d5ba4"
+        },
+        {
+          "league": "I2",
+          "variant": "TOP5",
+          "lock_id": "20261129_080030_I2_TOP5_fc5b723a",
+          "composition_fingerprint": "fc5b723a5a01906da374eb70"
+        },
+        {
+          "league": "N1",
+          "variant": "TOP3",
+          "lock_id": "20261129_080030_N1_TOP3_f2d53c02",
+          "composition_fingerprint": "f2d53c025781174208d4e852"
+        },
+        {
+          "league": "N1",
+          "variant": "TOP4",
+          "lock_id": "20261129_080030_N1_TOP4_a37eecd8",
+          "composition_fingerprint": "a37eecd867da9d1052ed759a"
+        },
+        {
+          "league": "N1",
+          "variant": "TOP5",
+          "lock_id": "20261129_080030_N1_TOP5_0ef395f9",
+          "composition_fingerprint": "0ef395f966d1d7fad6f223bb"
+        },
+        {
+          "league": "P1",
+          "variant": "TOP3",
+          "lock_id": "20261129_080030_P1_TOP3_109f9dae",
+          "composition_fingerprint": "109f9dae5d68d37d6f74e0ce"
+        },
+        {
+          "league": "P1",
+          "variant": "TOP4",
+          "lock_id": "20261129_080030_P1_TOP4_54eb401c",
+          "composition_fingerprint": "54eb401c0d0156619a8e27b3"
+        },
+        {
+          "league": "SP1",
+          "variant": "TOP3",
+          "lock_id": "20261127_140049_SP1_TOP3_95fedcdf",
+          "composition_fingerprint": "95fedcdf672e78283bd70142"
+        },
+        {
+          "league": "SP1",
+          "variant": "TOP4",
+          "lock_id": "20261127_140049_SP1_TOP4_e0fd2779",
+          "composition_fingerprint": "e0fd27797358977d882a1e03"
+        },
+        {
+          "league": "SP1",
+          "variant": "TOP5",
+          "lock_id": "20261129_080030_SP1_TOP5_96443c79",
+          "composition_fingerprint": "96443c79dbfd5fef08b488d4"
+        },
+        {
+          "league": "SP2",
+          "variant": "TOP3",
+          "lock_id": "20261129_080030_SP2_TOP3_14e12c47",
+          "composition_fingerprint": "14e12c475b1b8165c13cbe7e"
+        },
+        {
+          "league": "SP2",
+          "variant": "TOP4",
+          "lock_id": "20261129_080030_SP2_TOP4_ca83296d",
+          "composition_fingerprint": "ca83296d5f51ef18dc2cf46e"
+        },
+        {
+          "league": "SP2",
+          "variant": "TOP5",
+          "lock_id": "20261129_080030_SP2_TOP5_af7217e1",
+          "composition_fingerprint": "af7217e117b63ff2b7f62377"
+        },
+        {
+          "league": "T1",
+          "variant": "TOP3",
+          "lock_id": "20261129_080030_T1_TOP3_57f31958",
+          "composition_fingerprint": "57f3195892000f1585af9d63"
+        },
+        {
+          "league": "T1",
+          "variant": "TOP4",
+          "lock_id": "20261129_080030_T1_TOP4_e38fe751",
+          "composition_fingerprint": "e38fe7517f837506cc144fa0"
+        },
+        {
+          "league": "T1",
+          "variant": "TOP5",
+          "lock_id": "20261129_080030_T1_TOP5_79fc1b45",
+          "composition_fingerprint": "79fc1b458ed3fd55115261a5"
+        }
+      ]
+    },
     {
       "publication_id": "PUB_20261128_140119",
       "published_at": "2026-11-28T14:01:19",
@@ -8085,6 +8273,2010 @@
   ],
   "coupons": [
     {
+      "lock_id": "20261127_140049_SP1_TOP3_95fedcdf",
+      "locked_at": "2026-11-27 14:00:55",
+      "source_run": "20261127_140049",
+      "league": "SP1",
+      "variant": "TOP3",
+      "combined_odds": 11.108376,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Celta - Villarreal",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.46,
+          "model_probability": 1.0,
+          "edge": 0.6189248895434463,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Sociedad - Sevilla",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.12,
+          "model_probability": 1.0,
+          "edge": 0.559461634346845,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Valencia - Osasuna",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.13,
+          "model_probability": 0.99,
+          "edge": 0.549821543981418,
+          "margin": 0.98
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261127_140123",
+          "published_at": "2026-11-27T14:01:23",
+          "source_generated_at": "2026-11-27T14:01:19"
+        },
+        {
+          "publication_id": "PUB_20261128_080124",
+          "published_at": "2026-11-28T08:01:24",
+          "source_generated_at": "2026-11-28T08:01:20"
+        },
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-27T14:01:23",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261127_140049_SP1_TOP4_e0fd2779",
+      "locked_at": "2026-11-27 14:00:55",
+      "source_run": "20261127_140049",
+      "league": "SP1",
+      "variant": "TOP4",
+      "combined_odds": 22.88325456,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Celta - Villarreal",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.46,
+          "model_probability": 1.0,
+          "edge": 0.6189248895434463,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Sociedad - Sevilla",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.12,
+          "model_probability": 1.0,
+          "edge": 0.559461634346845,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Valencia - Osasuna",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.13,
+          "model_probability": 0.99,
+          "edge": 0.549821543981418,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 4,
+          "match": "Espanol - Getafe",
+          "match_date": "2026-11-30",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.06,
+          "model_probability": 0.99,
+          "edge": 0.5349196151269716,
+          "margin": 0.98
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261127_140123",
+          "published_at": "2026-11-27T14:01:23",
+          "source_generated_at": "2026-11-27T14:01:19"
+        },
+        {
+          "publication_id": "PUB_20261128_080124",
+          "published_at": "2026-11-28T08:01:24",
+          "source_generated_at": "2026-11-28T08:01:20"
+        },
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-27T14:01:23",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261128_080049_E0_TOP3_987e5115",
+      "locked_at": "2026-11-28 08:00:56",
+      "source_run": "20261128_080049",
+      "league": "E0",
+      "variant": "TOP3",
+      "combined_odds": 9.886248,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Fulham - Bournemouth",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.46,
+          "model_probability": 1.0,
+          "edge": 0.6183784579164213,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Sunderland - Tottenham",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.04,
+          "model_probability": 1.0,
+          "edge": 0.5393146077629307,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Arsenal - Man City",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.97,
+          "model_probability": 1.0,
+          "edge": 0.5225945507801706,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261128_080124",
+          "published_at": "2026-11-28T08:01:24",
+          "source_generated_at": "2026-11-28T08:01:20"
+        },
+        {
+          "publication_id": "PUB_20261128_140119",
+          "published_at": "2026-11-28T14:01:19",
+          "source_generated_at": "2026-11-28T14:01:16"
+        },
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-28T08:01:24",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_B1_TOP3_07784695",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "B1",
+      "variant": "TOP3",
+      "combined_odds": 4.993919999999999,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Antwerp - Anderlecht",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.92,
+          "model_probability": 1.0,
+          "edge": 0.5190409026798308,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Standard - Club Brugge",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.53,
+          "model_probability": 1.0,
+          "edge": 0.3955517295610499,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "St. Gilloise - Gent",
+          "match_date": "2026-11-29",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.7,
+          "model_probability": 0.93,
+          "edge": 0.3833333333333334,
+          "margin": 0.8600000000000001
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_B1_TOP4_17e866cc",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "B1",
+      "variant": "TOP4",
+      "combined_odds": 7.490879999999999,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Antwerp - Anderlecht",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.92,
+          "model_probability": 1.0,
+          "edge": 0.5190409026798308,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Standard - Club Brugge",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.53,
+          "model_probability": 1.0,
+          "edge": 0.3955517295610499,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "St. Gilloise - Gent",
+          "match_date": "2026-11-29",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.7,
+          "model_probability": 0.93,
+          "edge": 0.3833333333333334,
+          "margin": 0.8600000000000001
+        },
+        {
+          "leg_no": 4,
+          "match": "St Truiden - Genk",
+          "match_date": "2026-11-29",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.5,
+          "model_probability": 0.99,
+          "edge": 0.3687878787878789,
+          "margin": 0.98
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_D1_TOP3_72a23744",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "D1",
+      "variant": "TOP3",
+      "combined_odds": 8.314019999999998,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Freiburg - RB Leipzig",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.34,
+          "model_probability": 1.0,
+          "edge": 0.6003260817442176,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Dortmund - Leverkusen",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.09,
+          "model_probability": 1.0,
+          "edge": 0.5529164404292926,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Hoffenheim - Augsburg",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.7,
+          "model_probability": 1.0,
+          "edge": 0.4496984058595433,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_D2_TOP3_eb54ec74",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "D2",
+      "variant": "TOP3",
+      "combined_odds": 6.091374,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Greuther Furth - Bielefeld",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.13,
+          "model_probability": 1.0,
+          "edge": 0.5682568392493783,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Braunschweig - Wolfsburg",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.81,
+          "model_probability": 1.0,
+          "edge": 0.492637079138209,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Magdeburg - Cottbus",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.58,
+          "model_probability": 1.0,
+          "edge": 0.4196865996425922,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_E0_TOP4_17dd0c44",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "E0",
+      "variant": "TOP4",
+      "combined_odds": 17.39979648,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Fulham - Bournemouth",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.46,
+          "model_probability": 1.0,
+          "edge": 0.6183784579164213,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Sunderland - Tottenham",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.04,
+          "model_probability": 1.0,
+          "edge": 0.5393146077629307,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Arsenal - Man City",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.97,
+          "model_probability": 1.0,
+          "edge": 0.5225945507801706,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 4,
+          "match": "Everton - Liverpool",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.76,
+          "model_probability": 1.0,
+          "edge": 0.4658333605300088,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_E0_TOP5_52555dd4",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "E0",
+      "variant": "TOP5",
+      "combined_odds": 27.1436825088,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 5,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Fulham - Bournemouth",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.46,
+          "model_probability": 1.0,
+          "edge": 0.6183784579164213,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Sunderland - Tottenham",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.04,
+          "model_probability": 1.0,
+          "edge": 0.5393146077629307,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Arsenal - Man City",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.97,
+          "model_probability": 1.0,
+          "edge": 0.5225945507801706,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 4,
+          "match": "Everton - Liverpool",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.76,
+          "model_probability": 1.0,
+          "edge": 0.4658333605300088,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 5,
+          "match": "Brighton - Newcastle",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.56,
+          "model_probability": 1.0,
+          "edge": 0.3966664891634271,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_F1_TOP3_9c2c7d74",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "F1",
+      "variant": "TOP3",
+      "combined_odds": 11.384104999999998,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Toulouse - Rennes",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.51,
+          "model_probability": 0.99,
+          "edge": 0.6174101499376112,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 2,
+          "match": "Lyon - Monaco",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.35,
+          "model_probability": 1.0,
+          "edge": 0.6019136124257563,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Auxerre - Marseille",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.93,
+          "model_probability": 1.0,
+          "edge": 0.5152185008794379,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_G1_TOP3_2ad9f7f4",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "G1",
+      "variant": "TOP3",
+      "combined_odds": 6.026724,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "OFI Crete - Levadeiakos",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.98,
+          "model_probability": 0.97,
+          "edge": 0.5100349113478042,
+          "margin": 0.94
+        },
+        {
+          "leg_no": 2,
+          "match": "Aris - Olympiakos",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.78,
+          "model_probability": 1.0,
+          "edge": 0.4886396822615501,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "AEK - PAOK",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.71,
+          "model_probability": 1.0,
+          "edge": 0.4670810963549026,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_G1_TOP4_d50988dd",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "G1",
+      "variant": "TOP4",
+      "combined_odds": 10.60703424,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "OFI Crete - Levadeiakos",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.98,
+          "model_probability": 0.97,
+          "edge": 0.5100349113478042,
+          "margin": 0.94
+        },
+        {
+          "leg_no": 2,
+          "match": "Aris - Olympiakos",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.78,
+          "model_probability": 1.0,
+          "edge": 0.4886396822615501,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "AEK - PAOK",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.71,
+          "model_probability": 1.0,
+          "edge": 0.4670810963549026,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 4,
+          "match": "Atromitos - Panathinaikos",
+          "match_date": "2026-11-29",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.76,
+          "model_probability": 0.95,
+          "edge": 0.4243935309973046,
+          "margin": 0.8999999999999999
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_I1_TOP3_27517907",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "I1",
+      "variant": "TOP3",
+      "combined_odds": 7.92948,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Udinese - Fiorentina",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.21,
+          "model_probability": 0.99,
+          "edge": 0.5653381167058227,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 2,
+          "match": "Como - Juventus",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.95,
+          "model_probability": 1.0,
+          "edge": 0.519430209520858,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Lecce - Atalanta",
+          "match_date": "2026-11-30",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.84,
+          "model_probability": 0.99,
+          "edge": 0.4806820807634445,
+          "margin": 0.98
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_I1_TOP4_d93df5b7",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "I1",
+      "variant": "TOP4",
+      "combined_odds": 13.480116,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Udinese - Fiorentina",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.21,
+          "model_probability": 0.99,
+          "edge": 0.5653381167058227,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 2,
+          "match": "Como - Juventus",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.95,
+          "model_probability": 1.0,
+          "edge": 0.519430209520858,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Lecce - Atalanta",
+          "match_date": "2026-11-30",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.84,
+          "model_probability": 0.99,
+          "edge": 0.4806820807634445,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 4,
+          "match": "Cagliari - Milan",
+          "match_date": "2026-11-30",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.7,
+          "model_probability": 1.0,
+          "edge": 0.4477510194469577,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_I1_TOP5_b10284ea",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "I1",
+      "variant": "TOP5",
+      "combined_odds": 22.2421914,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 5,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Udinese - Fiorentina",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.21,
+          "model_probability": 0.99,
+          "edge": 0.5653381167058227,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 2,
+          "match": "Como - Juventus",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.95,
+          "model_probability": 1.0,
+          "edge": 0.519430209520858,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Lecce - Atalanta",
+          "match_date": "2026-11-30",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.84,
+          "model_probability": 0.99,
+          "edge": 0.4806820807634445,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 4,
+          "match": "Cagliari - Milan",
+          "match_date": "2026-11-30",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.7,
+          "model_probability": 1.0,
+          "edge": 0.4477510194469577,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 5,
+          "match": "Sassuolo - Napoli",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.65,
+          "model_probability": 1.0,
+          "edge": 0.4301990570979571,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_I2_TOP3_da7d989e",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "I2",
+      "variant": "TOP3",
+      "combined_odds": 11.633439999999998,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Sudtirol - Mantova",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.38,
+          "model_probability": 0.99,
+          "edge": 0.6055012432530777,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 2,
+          "match": "Sampdoria - Cremonese",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.6,
+          "model_probability": 0.95,
+          "edge": 0.598140020715201,
+          "margin": 0.91
+        },
+        {
+          "leg_no": 3,
+          "match": "Arezzo - Pisa",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.88,
+          "model_probability": 0.99,
+          "edge": 0.5043076391819821,
+          "margin": 0.98
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_I2_TOP4_d179ed40",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "I2",
+      "variant": "TOP4",
+      "combined_odds": 16.519484799999997,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Sudtirol - Mantova",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.38,
+          "model_probability": 0.99,
+          "edge": 0.6055012432530777,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 2,
+          "match": "Sampdoria - Cremonese",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.6,
+          "model_probability": 0.95,
+          "edge": 0.598140020715201,
+          "margin": 0.91
+        },
+        {
+          "leg_no": 3,
+          "match": "Arezzo - Pisa",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.88,
+          "model_probability": 0.99,
+          "edge": 0.5043076391819821,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 4,
+          "match": "Modena - Padova",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.42,
+          "model_probability": 1.0,
+          "edge": 0.3551092134580066,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_I2_TOP5_fc5b723a",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "I2",
+      "variant": "TOP5",
+      "combined_odds": 28.909098399999998,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 5,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Sudtirol - Mantova",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.38,
+          "model_probability": 0.99,
+          "edge": 0.6055012432530777,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 2,
+          "match": "Sampdoria - Cremonese",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.6,
+          "model_probability": 0.95,
+          "edge": 0.598140020715201,
+          "margin": 0.91
+        },
+        {
+          "leg_no": 3,
+          "match": "Arezzo - Pisa",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.88,
+          "model_probability": 0.99,
+          "edge": 0.5043076391819821,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 4,
+          "match": "Modena - Padova",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.42,
+          "model_probability": 1.0,
+          "edge": 0.3551092134580066,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 5,
+          "match": "Catanzaro - Avellino",
+          "match_date": "2026-11-30",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.75,
+          "model_probability": 0.86,
+          "edge": 0.3304301075268817,
+          "margin": 0.72
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_N1_TOP3_f2d53c02",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "N1",
+      "variant": "TOP3",
+      "combined_odds": 8.270976,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Den Haag - Utrecht",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.38,
+          "model_probability": 0.95,
+          "edge": 0.5597753251872291,
+          "margin": 0.8999999999999999
+        },
+        {
+          "leg_no": 2,
+          "match": "For Sittard - Heerenveen",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.92,
+          "model_probability": 1.0,
+          "edge": 0.5160366808320286,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Nijmegen - Twente",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.81,
+          "model_probability": 1.0,
+          "edge": 0.4876015527225675,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_N1_TOP4_a37eecd8",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "N1",
+      "variant": "TOP4",
+      "combined_odds": 12.65459328,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Den Haag - Utrecht",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.38,
+          "model_probability": 0.95,
+          "edge": 0.5597753251872291,
+          "margin": 0.8999999999999999
+        },
+        {
+          "leg_no": 2,
+          "match": "For Sittard - Heerenveen",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.92,
+          "model_probability": 1.0,
+          "edge": 0.5160366808320286,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Nijmegen - Twente",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.81,
+          "model_probability": 1.0,
+          "edge": 0.4876015527225675,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 4,
+          "match": "Zwolle - AZ Alkmaar",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.53,
+          "model_probability": 0.99,
+          "edge": 0.3830436336172942,
+          "margin": 0.98
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_N1_TOP5_0ef395f9",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "N1",
+      "variant": "TOP5",
+      "combined_odds": 17.210246860799998,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 5,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Den Haag - Utrecht",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.38,
+          "model_probability": 0.95,
+          "edge": 0.5597753251872291,
+          "margin": 0.8999999999999999
+        },
+        {
+          "leg_no": 2,
+          "match": "For Sittard - Heerenveen",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.92,
+          "model_probability": 1.0,
+          "edge": 0.5160366808320286,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Nijmegen - Twente",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.81,
+          "model_probability": 1.0,
+          "edge": 0.4876015527225675,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 4,
+          "match": "Zwolle - AZ Alkmaar",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.53,
+          "model_probability": 0.99,
+          "edge": 0.3830436336172942,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 5,
+          "match": "Feyenoord - Ajax",
+          "match_date": "2026-11-29",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.36,
+          "model_probability": 0.99,
+          "edge": 0.3070163170163169,
+          "margin": 0.98
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_P1_TOP3_109f9dae",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "P1",
+      "variant": "TOP3",
+      "combined_odds": 6.1902,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Porto - Sp Lisbon",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.9,
+          "model_probability": 1.0,
+          "edge": 0.5111388409733182,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Gil Vicente - Estoril",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.8,
+          "model_probability": 1.0,
+          "edge": 0.4850204982655314,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Casa Pia - Sp Braga",
+          "match_date": "2026-11-30",
+          "market": "TOTAL_25",
+          "choice": "UNDER_2_5",
+          "odds": 1.81,
+          "model_probability": 0.91,
+          "edge": 0.3965591397849463,
+          "margin": 0.8200000000000001
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_P1_TOP4_54eb401c",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "P1",
+      "variant": "TOP4",
+      "combined_odds": 8.728181999999999,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Porto - Sp Lisbon",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.9,
+          "model_probability": 1.0,
+          "edge": 0.5111388409733182,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Gil Vicente - Estoril",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.8,
+          "model_probability": 1.0,
+          "edge": 0.4850204982655314,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Casa Pia - Sp Braga",
+          "match_date": "2026-11-30",
+          "market": "TOTAL_25",
+          "choice": "UNDER_2_5",
+          "odds": 1.81,
+          "model_probability": 0.91,
+          "edge": 0.3965591397849463,
+          "margin": 0.8200000000000001
+        },
+        {
+          "leg_no": 4,
+          "match": "Benfica - Famalicao",
+          "match_date": "2026-11-30",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.41,
+          "model_probability": 1.0,
+          "edge": 0.3422330097087378,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_SP1_TOP5_96443c79",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "SP1",
+      "variant": "TOP5",
+      "combined_odds": 28.1464031088,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 5,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Celta - Villarreal",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.46,
+          "model_probability": 1.0,
+          "edge": 0.6189248895434463,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Sociedad - Sevilla",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.12,
+          "model_probability": 1.0,
+          "edge": 0.559461634346845,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Valencia - Osasuna",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.13,
+          "model_probability": 0.98,
+          "edge": 0.539821543981418,
+          "margin": 0.96
+        },
+        {
+          "leg_no": 4,
+          "match": "Espanol - Getafe",
+          "match_date": "2026-11-30",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.06,
+          "model_probability": 0.99,
+          "edge": 0.5349196151269716,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 5,
+          "match": "La Coruna - Barcelona",
+          "match_date": "2026-11-29",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.23,
+          "model_probability": 1.0,
+          "edge": 0.2392996108949415,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_SP2_TOP3_14e12c47",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "SP2",
+      "variant": "TOP3",
+      "combined_odds": 5.66676,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Cadiz - Cordoba",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.12,
+          "model_probability": 1.0,
+          "edge": 0.5692558482072669,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Almeria - Sp Gijon",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.65,
+          "model_probability": 1.0,
+          "edge": 0.4473251299598605,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Oviedo - Celta B",
+          "match_date": "2026-11-30",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.62,
+          "model_probability": 0.98,
+          "edge": 0.4074406332453825,
+          "margin": 0.96
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_SP2_TOP4_ca83296d",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "SP2",
+      "variant": "TOP4",
+      "combined_odds": 8.6134752,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Cadiz - Cordoba",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.12,
+          "model_probability": 1.0,
+          "edge": 0.5692558482072669,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Almeria - Sp Gijon",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.65,
+          "model_probability": 1.0,
+          "edge": 0.4473251299598605,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Oviedo - Celta B",
+          "match_date": "2026-11-30",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.62,
+          "model_probability": 0.98,
+          "edge": 0.4074406332453825,
+          "margin": 0.96
+        },
+        {
+          "leg_no": 4,
+          "match": "Granada - Ceuta",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.52,
+          "model_probability": 1.0,
+          "edge": 0.3980773970914469,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_SP2_TOP5_af7217e1",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "SP2",
+      "variant": "TOP5",
+      "combined_odds": 15.245851104,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 5,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Cadiz - Cordoba",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.12,
+          "model_probability": 1.0,
+          "edge": 0.5692558482072669,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Almeria - Sp Gijon",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.65,
+          "model_probability": 1.0,
+          "edge": 0.4473251299598605,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Oviedo - Celta B",
+          "match_date": "2026-11-30",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.62,
+          "model_probability": 0.98,
+          "edge": 0.4074406332453825,
+          "margin": 0.96
+        },
+        {
+          "leg_no": 4,
+          "match": "Granada - Ceuta",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.52,
+          "model_probability": 1.0,
+          "edge": 0.3980773970914469,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 5,
+          "match": "Mallorca - Castellon",
+          "match_date": "2026-11-29",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.77,
+          "model_probability": 0.82,
+          "edge": 0.2970889487870619,
+          "margin": 0.6399999999999999
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_T1_TOP3_57f31958",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "T1",
+      "variant": "TOP3",
+      "combined_odds": 7.52,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Goztep - Trabzonspor",
+          "match_date": "2026-11-30",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.0,
+          "model_probability": 1.0,
+          "edge": 0.5408358804618089,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Corum - Kocaelispor",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.88,
+          "model_probability": 0.97,
+          "edge": 0.4814950346891579,
+          "margin": 0.95
+        },
+        {
+          "leg_no": 3,
+          "match": "Besiktas - Galatasaray",
+          "match_date": "2026-11-30",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.0,
+          "model_probability": 0.94,
+          "edge": 0.4805704004166731,
+          "margin": 0.8799999999999999
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_T1_TOP4_e38fe751",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "T1",
+      "variant": "TOP4",
+      "combined_odds": 11.4304,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Goztep - Trabzonspor",
+          "match_date": "2026-11-30",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.0,
+          "model_probability": 1.0,
+          "edge": 0.5408358804618089,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Corum - Kocaelispor",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.88,
+          "model_probability": 0.97,
+          "edge": 0.4814950346891579,
+          "margin": 0.95
+        },
+        {
+          "leg_no": 3,
+          "match": "Besiktas - Galatasaray",
+          "match_date": "2026-11-30",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.0,
+          "model_probability": 0.94,
+          "edge": 0.4805704004166731,
+          "margin": 0.8799999999999999
+        },
+        {
+          "leg_no": 4,
+          "match": "Fenerbahce - Erzurumspor",
+          "match_date": "2026-11-29",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.52,
+          "model_probability": 1.0,
+          "edge": 0.3877551020408163,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
+      "lock_id": "20261129_080030_T1_TOP5_79fc1b45",
+      "locked_at": "2026-11-29 08:00:37",
+      "source_run": "20261129_080030",
+      "league": "T1",
+      "variant": "TOP5",
+      "combined_odds": 17.831424,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 5,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Goztep - Trabzonspor",
+          "match_date": "2026-11-30",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.0,
+          "model_probability": 1.0,
+          "edge": 0.5408358804618089,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Corum - Kocaelispor",
+          "match_date": "2026-11-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.88,
+          "model_probability": 0.97,
+          "edge": 0.4814950346891579,
+          "margin": 0.95
+        },
+        {
+          "leg_no": 3,
+          "match": "Besiktas - Galatasaray",
+          "match_date": "2026-11-30",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.0,
+          "model_probability": 0.94,
+          "edge": 0.4805704004166731,
+          "margin": 0.8799999999999999
+        },
+        {
+          "leg_no": 4,
+          "match": "Fenerbahce - Erzurumspor",
+          "match_date": "2026-11-29",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.52,
+          "model_probability": 1.0,
+          "edge": 0.3877551020408163,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 5,
+          "match": "Eyupspor - Buyuksehyr",
+          "match_date": "2026-11-29",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.56,
+          "model_probability": 0.98,
+          "edge": 0.3851948051948053,
+          "margin": 0.96
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261129_080107",
+          "published_at": "2026-11-29T08:01:07",
+          "source_generated_at": "2026-11-29T08:01:04"
+        }
+      ],
+      "first_published_at": "2026-11-29T08:01:07",
+      "last_published_at": "2026-11-29T08:01:07"
+    },
+    {
       "lock_id": "20261127_140049_D1_TOP3_7b0bc8d9",
       "locked_at": "2026-11-27 14:00:55",
       "source_run": "20261127_140049",
@@ -9253,68 +11445,6 @@
       "last_published_at": "2026-11-28T14:01:19"
     },
     {
-      "lock_id": "20261128_080049_E0_TOP3_987e5115",
-      "locked_at": "2026-11-28 08:00:56",
-      "source_run": "20261128_080049",
-      "league": "E0",
-      "variant": "TOP3",
-      "combined_odds": 9.886248,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
-      "legs_count": 3,
-      "legs": [
-        {
-          "leg_no": 1,
-          "match": "Fulham - Bournemouth",
-          "match_date": "2026-11-29",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 2.46,
-          "model_probability": 1.0,
-          "edge": 0.6183784579164213,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 2,
-          "match": "Sunderland - Tottenham",
-          "match_date": "2026-11-29",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 2.04,
-          "model_probability": 1.0,
-          "edge": 0.5393146077629307,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 3,
-          "match": "Arsenal - Man City",
-          "match_date": "2026-11-29",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 1.97,
-          "model_probability": 1.0,
-          "edge": 0.5225945507801706,
-          "margin": 1.0
-        }
-      ],
-      "publications": [
-        {
-          "publication_id": "PUB_20261128_080124",
-          "published_at": "2026-11-28T08:01:24",
-          "source_generated_at": "2026-11-28T08:01:20"
-        },
-        {
-          "publication_id": "PUB_20261128_140119",
-          "published_at": "2026-11-28T14:01:19",
-          "source_generated_at": "2026-11-28T14:01:16"
-        }
-      ],
-      "first_published_at": "2026-11-28T08:01:24",
-      "last_published_at": "2026-11-28T14:01:19"
-    },
-    {
       "lock_id": "20261128_080049_E0_TOP4_21d2542f",
       "locked_at": "2026-11-28 08:00:56",
       "source_run": "20261128_080049",
@@ -9915,7 +12045,7 @@
       "source_run": "20261128_140044",
       "league": "B1",
       "variant": "TOP5",
-      "combined_odds": 27.204099148799997,
+      "combined_odds": 27.2040991488,
       "status": "UNSETTLED",
       "profit_1u": null,
       "won_legs": 0,
@@ -11580,7 +13710,7 @@
       "source_run": "20261128_140044",
       "league": "SP2",
       "variant": "TOP5",
-      "combined_odds": 27.664615109999996,
+      "combined_odds": 27.66461511,
       "status": "UNSETTLED",
       "profit_1u": null,
       "won_legs": 0,
@@ -12570,141 +14700,6 @@
           "model_probability": 0.96,
           "edge": 0.450907224356906,
           "margin": 0.93
-        }
-      ],
-      "publications": [
-        {
-          "publication_id": "PUB_20261127_140123",
-          "published_at": "2026-11-27T14:01:23",
-          "source_generated_at": "2026-11-27T14:01:19"
-        },
-        {
-          "publication_id": "PUB_20261128_080124",
-          "published_at": "2026-11-28T08:01:24",
-          "source_generated_at": "2026-11-28T08:01:20"
-        }
-      ],
-      "first_published_at": "2026-11-27T14:01:23",
-      "last_published_at": "2026-11-28T08:01:24"
-    },
-    {
-      "lock_id": "20261127_140049_SP1_TOP3_95fedcdf",
-      "locked_at": "2026-11-27 14:00:55",
-      "source_run": "20261127_140049",
-      "league": "SP1",
-      "variant": "TOP3",
-      "combined_odds": 11.108376,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
-      "legs_count": 3,
-      "legs": [
-        {
-          "leg_no": 1,
-          "match": "Celta - Villarreal",
-          "match_date": "2026-11-29",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 2.46,
-          "model_probability": 1.0,
-          "edge": 0.6189248895434463,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 2,
-          "match": "Sociedad - Sevilla",
-          "match_date": "2026-11-29",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 2.12,
-          "model_probability": 1.0,
-          "edge": 0.559461634346845,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 3,
-          "match": "Valencia - Osasuna",
-          "match_date": "2026-11-29",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 2.13,
-          "model_probability": 0.99,
-          "edge": 0.549821543981418,
-          "margin": 0.98
-        }
-      ],
-      "publications": [
-        {
-          "publication_id": "PUB_20261127_140123",
-          "published_at": "2026-11-27T14:01:23",
-          "source_generated_at": "2026-11-27T14:01:19"
-        },
-        {
-          "publication_id": "PUB_20261128_080124",
-          "published_at": "2026-11-28T08:01:24",
-          "source_generated_at": "2026-11-28T08:01:20"
-        }
-      ],
-      "first_published_at": "2026-11-27T14:01:23",
-      "last_published_at": "2026-11-28T08:01:24"
-    },
-    {
-      "lock_id": "20261127_140049_SP1_TOP4_e0fd2779",
-      "locked_at": "2026-11-27 14:00:55",
-      "source_run": "20261127_140049",
-      "league": "SP1",
-      "variant": "TOP4",
-      "combined_odds": 22.88325456,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
-      "legs_count": 4,
-      "legs": [
-        {
-          "leg_no": 1,
-          "match": "Celta - Villarreal",
-          "match_date": "2026-11-29",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 2.46,
-          "model_probability": 1.0,
-          "edge": 0.6189248895434463,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 2,
-          "match": "Sociedad - Sevilla",
-          "match_date": "2026-11-29",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 2.12,
-          "model_probability": 1.0,
-          "edge": 0.559461634346845,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 3,
-          "match": "Valencia - Osasuna",
-          "match_date": "2026-11-29",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 2.13,
-          "model_probability": 0.99,
-          "edge": 0.549821543981418,
-          "margin": 0.98
-        },
-        {
-          "leg_no": 4,
-          "match": "Espanol - Getafe",
-          "match_date": "2026-11-30",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 2.06,
-          "model_probability": 0.99,
-          "edge": 0.5349196151269716,
-          "margin": 0.98
         }
       ],
       "publications": [
