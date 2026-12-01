@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "JEV VALUE AUTO V1 / Football-Data",
-  "generated_at": "2026-12-01T08:02:13+01:00",
+  "generated_at": "2026-12-01T14:01:11+01:00",
   "legs": [
     {
       "key": "2026-10-14|norwich - southampton|1x2|home",
@@ -4611,6 +4611,39 @@
       "market": "1X2",
       "league": "SP1",
       "result": "LOSS"
+    },
+    {
+      "key": "2026-11-30|besiktas - galatasaray|1x2|home",
+      "date": "2026-11-30",
+      "profit": -1.0,
+      "odds": 2.0,
+      "match": "Besiktas - Galatasaray",
+      "choice": "HOME",
+      "market": "1X2",
+      "league": "T1",
+      "result": "LOSS"
+    },
+    {
+      "key": "2026-11-30|espanol - getafe|1x2|home",
+      "date": "2026-11-30",
+      "profit": -1.0,
+      "odds": 2.06,
+      "match": "Espanol - Getafe",
+      "choice": "HOME",
+      "market": "1X2",
+      "league": "SP1",
+      "result": "LOSS"
+    },
+    {
+      "key": "2026-11-30|goztep - trabzonspor|1x2|away",
+      "date": "2026-11-30",
+      "profit": 1.0,
+      "odds": 2.0,
+      "match": "Goztep - Trabzonspor",
+      "choice": "AWAY",
+      "market": "1X2",
+      "league": "T1",
+      "result": "WIN"
     }
   ]
 }
