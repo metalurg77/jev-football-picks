@@ -1,15 +1,59 @@
 {
-  "generated_at": "2026-12-01T14:01:01",
+  "generated_at": "2026-12-02T08:01:18",
   "summary": {
-    "total": 950,
+    "total": 953,
     "win": 81,
     "loss": 854,
-    "unsettled": 15,
-    "TOP3": 320,
-    "TOP4": 323,
-    "TOP5": 307
+    "unsettled": 18,
+    "TOP3": 321,
+    "TOP4": 324,
+    "TOP5": 308
   },
   "publications": [
+    {
+      "publication_id": "PUB_20261202_080113",
+      "published_at": "2026-12-02T08:01:13",
+      "source_generated_at": "2026-12-02T08:01:08",
+      "coupon_count": 6,
+      "items": [
+        {
+          "league": "E0",
+          "variant": "TOP3",
+          "lock_id": "20261202_080017_E0_TOP3_aecaf2b2",
+          "composition_fingerprint": "aecaf2b27ff2b15a970683a4"
+        },
+        {
+          "league": "E0",
+          "variant": "TOP4",
+          "lock_id": "20261202_080017_E0_TOP4_9f6cf60a",
+          "composition_fingerprint": "9f6cf60a4ff5518dd7222c37"
+        },
+        {
+          "league": "E0",
+          "variant": "TOP5",
+          "lock_id": "20261202_080017_E0_TOP5_cb5178fe",
+          "composition_fingerprint": "cb5178fec55c9fc7c1c548ed"
+        },
+        {
+          "league": "SC0",
+          "variant": "TOP3",
+          "lock_id": "20261201_140020_SC0_TOP3_885ce6ed",
+          "composition_fingerprint": "885ce6ed348173e7ff8ced7f"
+        },
+        {
+          "league": "SC0",
+          "variant": "TOP4",
+          "lock_id": "20261201_140020_SC0_TOP4_0c477f41",
+          "composition_fingerprint": "0c477f415cb1aaf2d8f80c4f"
+        },
+        {
+          "league": "SC0",
+          "variant": "TOP5",
+          "lock_id": "20261201_140020_SC0_TOP5_860942ed",
+          "composition_fingerprint": "860942edefd4ae7b7bf3fd50"
+        }
+      ]
+    },
     {
       "publication_id": "PUB_20261201_140056",
       "published_at": "2026-12-01T14:00:56",
@@ -8484,6 +8528,429 @@
   ],
   "coupons": [
     {
+      "lock_id": "20261201_140020_SC0_TOP3_885ce6ed",
+      "locked_at": "2026-12-01 14:00:25",
+      "source_run": "20261201_140020",
+      "league": "SC0",
+      "variant": "TOP3",
+      "combined_odds": 9.205728,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Falkirk - Motherwell",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.28,
+          "model_probability": 1.0,
+          "edge": 0.5925146256088905,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Kilmarnock - Hibernian",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.06,
+          "model_probability": 1.0,
+          "edge": 0.5486469867107422,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "St Johnstone - St Mirren",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.96,
+          "model_probability": 1.0,
+          "edge": 0.5247232472324723,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261201_140056",
+          "published_at": "2026-12-01T14:00:56",
+          "source_generated_at": "2026-12-01T14:00:52"
+        },
+        {
+          "publication_id": "PUB_20261202_080113",
+          "published_at": "2026-12-02T08:01:13",
+          "source_generated_at": "2026-12-02T08:01:08"
+        }
+      ],
+      "first_published_at": "2026-12-01T14:00:56",
+      "last_published_at": "2026-12-02T08:01:13"
+    },
+    {
+      "lock_id": "20261201_140020_SC0_TOP4_0c477f41",
+      "locked_at": "2026-12-01 14:00:25",
+      "source_run": "20261201_140020",
+      "league": "SC0",
+      "variant": "TOP4",
+      "combined_odds": 14.36093568,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Falkirk - Motherwell",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.28,
+          "model_probability": 1.0,
+          "edge": 0.5925146256088905,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Kilmarnock - Hibernian",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.06,
+          "model_probability": 1.0,
+          "edge": 0.5486469867107422,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "St Johnstone - St Mirren",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.96,
+          "model_probability": 1.0,
+          "edge": 0.5247232472324723,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 4,
+          "match": "Hearts - Aberdeen",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.56,
+          "model_probability": 1.0,
+          "edge": 0.4029830825186025,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261201_140056",
+          "published_at": "2026-12-01T14:00:56",
+          "source_generated_at": "2026-12-01T14:00:52"
+        },
+        {
+          "publication_id": "PUB_20261202_080113",
+          "published_at": "2026-12-02T08:01:13",
+          "source_generated_at": "2026-12-02T08:01:08"
+        }
+      ],
+      "first_published_at": "2026-12-01T14:00:56",
+      "last_published_at": "2026-12-02T08:01:13"
+    },
+    {
+      "lock_id": "20261201_140020_SC0_TOP5_860942ed",
+      "locked_at": "2026-12-01 14:00:25",
+      "source_run": "20261201_140020",
+      "league": "SC0",
+      "variant": "TOP5",
+      "combined_odds": 20.2489193088,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 5,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Falkirk - Motherwell",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.28,
+          "model_probability": 1.0,
+          "edge": 0.5925146256088905,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Kilmarnock - Hibernian",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.06,
+          "model_probability": 1.0,
+          "edge": 0.5486469867107422,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "St Johnstone - St Mirren",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.96,
+          "model_probability": 1.0,
+          "edge": 0.5247232472324723,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 4,
+          "match": "Hearts - Aberdeen",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.56,
+          "model_probability": 1.0,
+          "edge": 0.4029830825186025,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 5,
+          "match": "Dundee - Celtic",
+          "match_date": "2026-12-02",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.41,
+          "model_probability": 1.0,
+          "edge": 0.3389423076923077,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261201_140056",
+          "published_at": "2026-12-01T14:00:56",
+          "source_generated_at": "2026-12-01T14:00:52"
+        },
+        {
+          "publication_id": "PUB_20261202_080113",
+          "published_at": "2026-12-02T08:01:13",
+          "source_generated_at": "2026-12-02T08:01:08"
+        }
+      ],
+      "first_published_at": "2026-12-01T14:00:56",
+      "last_published_at": "2026-12-02T08:01:13"
+    },
+    {
+      "lock_id": "20261202_080017_E0_TOP3_aecaf2b2",
+      "locked_at": "2026-12-02 08:00:28",
+      "source_run": "20261202_080017",
+      "league": "E0",
+      "variant": "TOP3",
+      "combined_odds": 9.194358,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Newcastle - Man United",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.26,
+          "model_probability": 1.0,
+          "edge": 0.5851691876000031,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Bournemouth - Brighton",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.13,
+          "model_probability": 1.0,
+          "edge": 0.5617386215813343,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Brentford - Arsenal",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.91,
+          "model_probability": 1.0,
+          "edge": 0.5098068410024367,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261202_080113",
+          "published_at": "2026-12-02T08:01:13",
+          "source_generated_at": "2026-12-02T08:01:08"
+        }
+      ],
+      "first_published_at": "2026-12-02T08:01:13",
+      "last_published_at": "2026-12-02T08:01:13"
+    },
+    {
+      "lock_id": "20261202_080017_E0_TOP4_9f6cf60a",
+      "locked_at": "2026-12-02 08:00:28",
+      "source_run": "20261202_080017",
+      "league": "E0",
+      "variant": "TOP4",
+      "combined_odds": 17.745110939999996,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Newcastle - Man United",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.26,
+          "model_probability": 1.0,
+          "edge": 0.5851691876000031,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Bournemouth - Brighton",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.13,
+          "model_probability": 1.0,
+          "edge": 0.5617386215813343,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Brentford - Arsenal",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.91,
+          "model_probability": 1.0,
+          "edge": 0.5098068410024367,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 4,
+          "match": "Hull - Nott'm Forest",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.93,
+          "model_probability": 0.99,
+          "edge": 0.5051497374827676,
+          "margin": 0.98
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261202_080113",
+          "published_at": "2026-12-02T08:01:13",
+          "source_generated_at": "2026-12-02T08:01:08"
+        }
+      ],
+      "first_published_at": "2026-12-02T08:01:13",
+      "last_published_at": "2026-12-02T08:01:13"
+    },
+    {
+      "lock_id": "20261202_080017_E0_TOP5_cb5178fe",
+      "locked_at": "2026-12-02 08:00:28",
+      "source_run": "20261202_080017",
+      "league": "E0",
+      "variant": "TOP5",
+      "combined_odds": 30.344139707399997,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 5,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Newcastle - Man United",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.26,
+          "model_probability": 1.0,
+          "edge": 0.5851691876000031,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 2,
+          "match": "Bournemouth - Brighton",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.13,
+          "model_probability": 1.0,
+          "edge": 0.5617386215813343,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 3,
+          "match": "Brentford - Arsenal",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.91,
+          "model_probability": 1.0,
+          "edge": 0.5098068410024367,
+          "margin": 1.0
+        },
+        {
+          "leg_no": 4,
+          "match": "Hull - Nott'm Forest",
+          "match_date": "2026-12-02",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.93,
+          "model_probability": 0.99,
+          "edge": 0.5051497374827676,
+          "margin": 0.98
+        },
+        {
+          "leg_no": 5,
+          "match": "Tottenham - Fulham",
+          "match_date": "2026-12-03",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.71,
+          "model_probability": 1.0,
+          "edge": 0.4539062274862396,
+          "margin": 1.0
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261202_080113",
+          "published_at": "2026-12-02T08:01:13",
+          "source_generated_at": "2026-12-02T08:01:08"
+        }
+      ],
+      "first_published_at": "2026-12-02T08:01:13",
+      "last_published_at": "2026-12-02T08:01:13"
+    },
+    {
       "lock_id": "20261201_140020_E0_TOP3_ca4f338a",
       "locked_at": "2026-12-01 14:00:25",
       "source_run": "20261201_140020",
@@ -9082,210 +9549,6 @@
           "odds": 1.95,
           "model_probability": 1.0,
           "edge": 0.5245505564539141,
-          "margin": 1.0
-        }
-      ],
-      "publications": [
-        {
-          "publication_id": "PUB_20261201_140056",
-          "published_at": "2026-12-01T14:00:56",
-          "source_generated_at": "2026-12-01T14:00:52"
-        }
-      ],
-      "first_published_at": "2026-12-01T14:00:56",
-      "last_published_at": "2026-12-01T14:00:56"
-    },
-    {
-      "lock_id": "20261201_140020_SC0_TOP3_885ce6ed",
-      "locked_at": "2026-12-01 14:00:25",
-      "source_run": "20261201_140020",
-      "league": "SC0",
-      "variant": "TOP3",
-      "combined_odds": 9.205728,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
-      "legs_count": 3,
-      "legs": [
-        {
-          "leg_no": 1,
-          "match": "Falkirk - Motherwell",
-          "match_date": "2026-12-02",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 2.28,
-          "model_probability": 1.0,
-          "edge": 0.5925146256088905,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 2,
-          "match": "Kilmarnock - Hibernian",
-          "match_date": "2026-12-02",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 2.06,
-          "model_probability": 1.0,
-          "edge": 0.5486469867107422,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 3,
-          "match": "St Johnstone - St Mirren",
-          "match_date": "2026-12-02",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 1.96,
-          "model_probability": 1.0,
-          "edge": 0.5247232472324723,
-          "margin": 1.0
-        }
-      ],
-      "publications": [
-        {
-          "publication_id": "PUB_20261201_140056",
-          "published_at": "2026-12-01T14:00:56",
-          "source_generated_at": "2026-12-01T14:00:52"
-        }
-      ],
-      "first_published_at": "2026-12-01T14:00:56",
-      "last_published_at": "2026-12-01T14:00:56"
-    },
-    {
-      "lock_id": "20261201_140020_SC0_TOP4_0c477f41",
-      "locked_at": "2026-12-01 14:00:25",
-      "source_run": "20261201_140020",
-      "league": "SC0",
-      "variant": "TOP4",
-      "combined_odds": 14.36093568,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
-      "legs_count": 4,
-      "legs": [
-        {
-          "leg_no": 1,
-          "match": "Falkirk - Motherwell",
-          "match_date": "2026-12-02",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 2.28,
-          "model_probability": 1.0,
-          "edge": 0.5925146256088905,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 2,
-          "match": "Kilmarnock - Hibernian",
-          "match_date": "2026-12-02",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 2.06,
-          "model_probability": 1.0,
-          "edge": 0.5486469867107422,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 3,
-          "match": "St Johnstone - St Mirren",
-          "match_date": "2026-12-02",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 1.96,
-          "model_probability": 1.0,
-          "edge": 0.5247232472324723,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 4,
-          "match": "Hearts - Aberdeen",
-          "match_date": "2026-12-02",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 1.56,
-          "model_probability": 1.0,
-          "edge": 0.4029830825186025,
-          "margin": 1.0
-        }
-      ],
-      "publications": [
-        {
-          "publication_id": "PUB_20261201_140056",
-          "published_at": "2026-12-01T14:00:56",
-          "source_generated_at": "2026-12-01T14:00:52"
-        }
-      ],
-      "first_published_at": "2026-12-01T14:00:56",
-      "last_published_at": "2026-12-01T14:00:56"
-    },
-    {
-      "lock_id": "20261201_140020_SC0_TOP5_860942ed",
-      "locked_at": "2026-12-01 14:00:25",
-      "source_run": "20261201_140020",
-      "league": "SC0",
-      "variant": "TOP5",
-      "combined_odds": 20.2489193088,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
-      "legs_count": 5,
-      "legs": [
-        {
-          "leg_no": 1,
-          "match": "Falkirk - Motherwell",
-          "match_date": "2026-12-02",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 2.28,
-          "model_probability": 1.0,
-          "edge": 0.5925146256088905,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 2,
-          "match": "Kilmarnock - Hibernian",
-          "match_date": "2026-12-02",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 2.06,
-          "model_probability": 1.0,
-          "edge": 0.5486469867107422,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 3,
-          "match": "St Johnstone - St Mirren",
-          "match_date": "2026-12-02",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 1.96,
-          "model_probability": 1.0,
-          "edge": 0.5247232472324723,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 4,
-          "match": "Hearts - Aberdeen",
-          "match_date": "2026-12-02",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 1.56,
-          "model_probability": 1.0,
-          "edge": 0.4029830825186025,
-          "margin": 1.0
-        },
-        {
-          "leg_no": 5,
-          "match": "Dundee - Celtic",
-          "match_date": "2026-12-02",
-          "market": "TOTAL_25",
-          "choice": "OVER_2_5",
-          "odds": 1.41,
-          "model_probability": 1.0,
-          "edge": 0.3389423076923077,
           "margin": 1.0
         }
       ],
