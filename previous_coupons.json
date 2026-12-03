@@ -16,7 +16,9 @@
       "market_probability": 0.4148308123999968,
       "edge": 0.5851691876000031,
       "margin": 1.0,
-      "coupon_combined_odds": 9.194358
+      "coupon_combined_odds": 9.194358,
+      "defensive_advantage_value": 1.8,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -32,7 +34,9 @@
       "market_probability": 0.4382613784186657,
       "edge": 0.5617386215813343,
       "margin": 1.0,
-      "coupon_combined_odds": 9.194358
+      "coupon_combined_odds": 9.194358,
+      "defensive_advantage_value": 1.0,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -48,7 +52,9 @@
       "market_probability": 0.4901931589975633,
       "edge": 0.5098068410024367,
       "margin": 1.0,
-      "coupon_combined_odds": 9.194358
+      "coupon_combined_odds": 9.194358,
+      "defensive_advantage_value": 1.2,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -64,7 +70,9 @@
       "market_probability": 0.4148308123999968,
       "edge": 0.5851691876000031,
       "margin": 1.0,
-      "coupon_combined_odds": 17.745110939999996
+      "coupon_combined_odds": 17.745110939999996,
+      "defensive_advantage_value": 1.8,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -80,7 +88,9 @@
       "market_probability": 0.4382613784186657,
       "edge": 0.5617386215813343,
       "margin": 1.0,
-      "coupon_combined_odds": 17.745110939999996
+      "coupon_combined_odds": 17.745110939999996,
+      "defensive_advantage_value": 1.0,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -96,7 +106,9 @@
       "market_probability": 0.4901931589975633,
       "edge": 0.5098068410024367,
       "margin": 1.0,
-      "coupon_combined_odds": 17.745110939999996
+      "coupon_combined_odds": 17.745110939999996,
+      "defensive_advantage_value": 1.2,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -112,7 +124,9 @@
       "market_probability": 0.4848502625172323,
       "edge": 0.5051497374827676,
       "margin": 0.98,
-      "coupon_combined_odds": 17.745110939999996
+      "coupon_combined_odds": 17.745110939999996,
+      "defensive_advantage_value": 2.6,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -128,7 +142,9 @@
       "market_probability": 0.4148308123999968,
       "edge": 0.5851691876000031,
       "margin": 1.0,
-      "coupon_combined_odds": 30.344139707399997
+      "coupon_combined_odds": 30.344139707399997,
+      "defensive_advantage_value": 1.8,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -144,7 +160,9 @@
       "market_probability": 0.4382613784186657,
       "edge": 0.5617386215813343,
       "margin": 1.0,
-      "coupon_combined_odds": 30.344139707399997
+      "coupon_combined_odds": 30.344139707399997,
+      "defensive_advantage_value": 1.0,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -160,7 +178,9 @@
       "market_probability": 0.4901931589975633,
       "edge": 0.5098068410024367,
       "margin": 1.0,
-      "coupon_combined_odds": 30.344139707399997
+      "coupon_combined_odds": 30.344139707399997,
+      "defensive_advantage_value": 1.2,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -176,7 +196,9 @@
       "market_probability": 0.4848502625172323,
       "edge": 0.5051497374827676,
       "margin": 0.98,
-      "coupon_combined_odds": 30.344139707399997
+      "coupon_combined_odds": 30.344139707399997,
+      "defensive_advantage_value": 2.6,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -192,7 +214,9 @@
       "market_probability": 0.5460937725137603,
       "edge": 0.4539062274862396,
       "margin": 1.0,
-      "coupon_combined_odds": 30.344139707399997
+      "coupon_combined_odds": 30.344139707399997,
+      "defensive_advantage_value": 1.2,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -208,7 +232,9 @@
       "market_probability": 0.4074853743911095,
       "edge": 0.5925146256088905,
       "margin": 1.0,
-      "coupon_combined_odds": 9.205728
+      "coupon_combined_odds": 9.205728,
+      "defensive_advantage_value": -2.4,
+      "defensive_advantage_status": "NO_ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -224,7 +250,9 @@
       "market_probability": 0.4513530132892577,
       "edge": 0.5486469867107422,
       "margin": 1.0,
-      "coupon_combined_odds": 9.205728
+      "coupon_combined_odds": 9.205728,
+      "defensive_advantage_value": 0.4,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -240,7 +268,9 @@
       "market_probability": 0.4752767527675277,
       "edge": 0.5247232472324723,
       "margin": 1.0,
-      "coupon_combined_odds": 9.205728
+      "coupon_combined_odds": 9.205728,
+      "defensive_advantage_value": -1.0,
+      "defensive_advantage_status": "NO_ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -256,7 +286,9 @@
       "market_probability": 0.4074853743911095,
       "edge": 0.5925146256088905,
       "margin": 1.0,
-      "coupon_combined_odds": 14.36093568
+      "coupon_combined_odds": 14.36093568,
+      "defensive_advantage_value": -2.4,
+      "defensive_advantage_status": "NO_ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -272,7 +304,9 @@
       "market_probability": 0.4513530132892577,
       "edge": 0.5486469867107422,
       "margin": 1.0,
-      "coupon_combined_odds": 14.36093568
+      "coupon_combined_odds": 14.36093568,
+      "defensive_advantage_value": 0.4,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -288,7 +322,9 @@
       "market_probability": 0.4752767527675277,
       "edge": 0.5247232472324723,
       "margin": 1.0,
-      "coupon_combined_odds": 14.36093568
+      "coupon_combined_odds": 14.36093568,
+      "defensive_advantage_value": -1.0,
+      "defensive_advantage_status": "NO_ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -304,7 +340,9 @@
       "market_probability": 0.5970169174813975,
       "edge": 0.4029830825186025,
       "margin": 1.0,
-      "coupon_combined_odds": 14.36093568
+      "coupon_combined_odds": 14.36093568,
+      "defensive_advantage_value": 1.0,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -320,7 +358,9 @@
       "market_probability": 0.4074853743911095,
       "edge": 0.5925146256088905,
       "margin": 1.0,
-      "coupon_combined_odds": 20.2489193088
+      "coupon_combined_odds": 20.2489193088,
+      "defensive_advantage_value": -2.4,
+      "defensive_advantage_status": "NO_ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -336,7 +376,9 @@
       "market_probability": 0.4513530132892577,
       "edge": 0.5486469867107422,
       "margin": 1.0,
-      "coupon_combined_odds": 20.2489193088
+      "coupon_combined_odds": 20.2489193088,
+      "defensive_advantage_value": 0.4,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -352,7 +394,9 @@
       "market_probability": 0.4752767527675277,
       "edge": 0.5247232472324723,
       "margin": 1.0,
-      "coupon_combined_odds": 20.2489193088
+      "coupon_combined_odds": 20.2489193088,
+      "defensive_advantage_value": -1.0,
+      "defensive_advantage_status": "NO_ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -368,7 +412,9 @@
       "market_probability": 0.5970169174813975,
       "edge": 0.4029830825186025,
       "margin": 1.0,
-      "coupon_combined_odds": 20.2489193088
+      "coupon_combined_odds": 20.2489193088,
+      "defensive_advantage_value": 1.0,
+      "defensive_advantage_status": "ADVANTAGE"
     },
     {
       "coupon_run": "20261202_080017",
@@ -384,7 +430,9 @@
       "market_probability": 0.6610576923076923,
       "edge": 0.3289423076923077,
       "margin": 0.98,
-      "coupon_combined_odds": 20.2489193088
+      "coupon_combined_odds": 20.2489193088,
+      "defensive_advantage_value": null,
+      "defensive_advantage_status": "NOT_APPLICABLE"
     }
   ]
 }
