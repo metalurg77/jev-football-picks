@@ -1670,7 +1670,13 @@
             <div class="match">${esc(l.leg_no)}. ${esc(l.match)}</div>
             <div class="meta">${esc(l.match_date || "—")}</div>
           </div>
-          <div class="history-leg-pick">${esc(l.market)} / ${esc(l.choice)}</div>
+          <div class="history-leg-pick">${esc(l.market)} / ${esc(l.choice)}<div>${l.defensive_advantage_status === "ADVANTAGE"
+    ? `<span style="color:#22c55e;font-weight:600;">&#128737; DEF +${Number(l.defensive_advantage_value).toFixed(2)}</span>`
+    : l.defensive_advantage_status === "NO_ADVANTAGE"
+    ? `<span style="opacity:0.65;">DEF ${Number(l.defensive_advantage_value).toFixed(2)}</span>`
+    : l.defensive_advantage_status === "UNKNOWN"
+    ? `<span style="opacity:0.65;">DEF N/A</span>`
+    : ""}</div></div><!-- JEV_DEF_HISTORY_V1 -->
           <div class="history-leg-odds">@ ${num(l.odds)}</div>
         </div>
       `).join("");
@@ -1967,7 +1973,13 @@
  const couponId = x => String(x.lock_id || '');
  const detail = (item, couponsById) => {
    const c=couponsById.get(couponId(item)) || item;
-   const legs=(Array.isArray(c.legs)?c.legs:[]).map(l=>`<div class="pub-leg">${esc(l.leg_no)}. ${esc(l.match)} · ${esc(l.market)} / ${esc(l.choice)} · kurs ${esc(l.odds)}</div>`).join('');
+   const legs=(Array.isArray(c.legs)?c.legs:[]).map(l=>`<div class="pub-leg">${esc(l.leg_no)}. ${esc(l.match)} · ${esc(l.market)} / ${esc(l.choice)} · kurs ${esc(l.odds)} ${l.defensive_advantage_status === "ADVANTAGE"
+    ? `<span style="color:#22c55e;font-weight:600;">&#128737; DEF +${Number(l.defensive_advantage_value).toFixed(2)}</span>`
+    : l.defensive_advantage_status === "NO_ADVANTAGE"
+    ? `<span style="opacity:0.65;">DEF ${Number(l.defensive_advantage_value).toFixed(2)}</span>`
+    : l.defensive_advantage_status === "UNKNOWN"
+    ? `<span style="opacity:0.65;">DEF N/A</span>`
+    : ""}</div>`).join('');
    const flag=item.isNew===true?'NOWY':item.isNew===false?'PONOWNY':'BRAK ID';
    return `<details class="pub-coupon"><summary><span>${esc(c.league||item.league)} · ${esc(c.variant||item.variant)} · ${flag}</span><span class="pub-stats"><span>${esc(c.status||'—')}</span><span>kurs ${esc(c.combined_odds??'—')}</span></span></summary><div class="pub-list"><div class="pub-note">LOCK: ${esc(c.lock_id||item.lock_id)}</div>${legs||'<div class="pub-empty">Brak szczegółów nóg.</div>'}</div></details>`;
  };
