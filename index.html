@@ -559,6 +559,7 @@
     <div class="update" id="globalUpdate">Ładowanie danych…</div>
   </header>
 
+  <p><a href="#baseDefSection" style="color:var(--accent)">BASE + DEF — niezależny moduł badawczy</a></p>
   <section class="section" id="currentSection">
     <div class="section-head">
       <div>
@@ -770,6 +771,24 @@
     Profit w PLN jest tylko przeliczeniem przy wskazanej stawce na cały kupon.
     Wyniki historyczne nie gwarantują przyszłych rezultatów.
   </div>
+<!-- BASE_DEF_DASHBOARD_V1 -->
+<style>
+#baseDefSection .bd-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}
+#baseDefSection .bd-kpi{padding:12px;border:1px solid var(--line,#334155);border-radius:8px;display:grid;gap:6px}
+#baseDefSection .bd-kpi small{color:var(--muted,#94a3b8)}
+#baseDefSection .bd-coupon{padding:10px;border-bottom:1px solid var(--line,#334155)}
+#baseDefSection select{margin:8px;padding:6px;background:#17233a;color:#fff;border:1px solid #475569;border-radius:6px}
+#baseDefEquity svg{width:100%;max-height:180px}
+</style>
+<section class="section" id="baseDefSection">
+<div class="section-head"><div><h2>BASE + DEF — TOP3 / TOP4 / TOP5</h2><div class="section-note" id="baseDefStatus">Ładowanie danych DEF…</div></div></div>
+<p>RESEARCH · 1X2 BET HOME/AWAY · DEF &gt; 0 · EDGE · bez dodatkowego minimum kursu · stawka wirtualna 1u.</p>
+<div class="bd-grid" id="baseDefCurrent"></div>
+<label>Okres <select id="baseDefPeriod"><option value="ALL">Od początku</option><option value="30">30 dni</option><option value="7">7 dni</option><option value="MONTH">Ten miesiąc</option></select></label>
+<label>Wariant <select id="baseDefVariant"><option value="ALL">Wszystkie</option><option>TOP3_DEF</option><option>TOP4_DEF</option><option>TOP5_DEF</option></select></label>
+<div class="bd-grid" id="baseDefMetrics"></div><h3>Equity curve (według daty meczowej)</h3><div id="baseDefEquity"></div><h3>Historia LOCK</h3><div id="baseDefHistory"></div>
+</section>
+<!-- /BASE_DEF_DASHBOARD_V1 -->
 </main>
 
 <script>
@@ -2089,5 +2108,6 @@
 })();
 </script>
 <script defer src="./jev_equity_4.js"></script>
+<script defer src="./jev_base_def_dashboard.js"></script>
 </body>
 </html>

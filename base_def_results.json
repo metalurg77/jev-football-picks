@@ -1,0 +1,57 @@
+{
+  "strategy_id": "BASE_DEF_V1",
+  "status": "RESEARCH",
+  "generated_utc": "2026-12-04T11:42:54.154662+00:00",
+  "coupons": [],
+  "errors": [],
+  "metrics": {
+    "TOP3_DEF": {
+      "total": 0,
+      "settled": 0,
+      "pending": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "roi": null,
+      "profit_1u": 0,
+      "profit_factor": null,
+      "max_drawdown_daily_1u": 0.0
+    },
+    "TOP4_DEF": {
+      "total": 0,
+      "settled": 0,
+      "pending": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "roi": null,
+      "profit_1u": 0,
+      "profit_factor": null,
+      "max_drawdown_daily_1u": 0.0
+    },
+    "TOP5_DEF": {
+      "total": 0,
+      "settled": 0,
+      "pending": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "roi": null,
+      "profit_1u": 0,
+      "profit_factor": null,
+      "max_drawdown_daily_1u": 0.0
+    },
+    "ALL_DEF": {
+      "total": 0,
+      "settled": 0,
+      "pending": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "roi": null,
+      "profit_1u": 0,
+      "profit_factor": null,
+      "max_drawdown_daily_1u": 0.0
+    }
+  }
+}
