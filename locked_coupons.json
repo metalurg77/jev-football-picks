@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:00:51",
+  "generated_at": "2026-12-04T14:00:47",
   "summary": {
     "total": 953,
     "win": 81,
@@ -10,6 +10,13 @@
     "TOP5": 308
   },
   "publications": [
+    {
+      "publication_id": "PUB_20261204_140041",
+      "published_at": "2026-12-04T14:00:41",
+      "source_generated_at": "2026-12-04T14:00:38",
+      "coupon_count": 0,
+      "items": []
+    },
     {
       "publication_id": "PUB_20261204_080045",
       "published_at": "2026-12-04T08:00:45",
@@ -9009,7 +9016,7 @@
       "status": "LOSS",
       "profit_1u": -1.0,
       "won_legs": 1,
-      "lost_legs": 3,
+      "lost_legs": 4,
       "legs_count": 5,
       "legs": [
         {

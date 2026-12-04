@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T08:00:35",
+  "generated_at": "2026-12-04T14:00:32",
   "source": "jev_official_slate_coupon_settled.csv",
   "stake_pln": 2.0,
   "coupons": [
@@ -23,8 +23,8 @@
       "official_snapshot": true,
       "legs": 5,
       "won_legs": 1,
-      "lost_legs": 3,
-      "all_settled": false,
+      "lost_legs": 4,
+      "all_settled": true,
       "coupon_result": "LOSS",
       "profit_1u": -1.0,
       "source_file": "20261202_080017_LEAGUE_TOP345_coupons.csv",
