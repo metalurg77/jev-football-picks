@@ -36,3 +36,26 @@ fetch('./base_def_results.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Erro
  coupons=d.coupons;$('baseDefStatus').textContent='RESEARCH · dane: '+(d.generated_utc||'—')+' · błędy źródła: '+(d.errors||[]).length;render();
 }).catch(e=>{$('baseDefStatus').textContent='Dane DEF niedostępne: '+e.message;render();});
 })();
+
+/* JEV_CONDITIONAL_WR_V1 */
+(async function(){
+  async function render(){
+    const root=document.getElementById('baseDefSection'); if(!root)return;
+    let el=document.getElementById('jevConditionalWR');
+    if(!el){el=document.createElement('section');el.id='jevConditionalWR';el.style.cssText='padding:16px;margin:16px 0;border:1px solid #8886;border-radius:8px;overflow-x:auto';root.after(el);}
+    try{
+      const r=await fetch('base_def_results.json',{cache:'no-store'});if(!r.ok)throw Error(r.status);
+      const d=(await r.json()).conditional_wr;if(!d)throw Error('brak danych CONDITIONAL WR');
+      const pct=x=>x==null?'—':(100*x).toFixed(2)+'%';const ci=x=>x?x.map(pct).join(' – '):'—';
+      const vs=['TOP3_DEF','TOP4_DEF','TOP5_DEF'];
+      let h='<h3>CONDITIONAL WR — RESEARCH V1</h3><p>Prospective LOCK · set: grupy czasowe LOCK (60 s), kolejność dat meczowych. Nie jest to kolejność rzeczywistego rozliczenia.</p><table style="width:100%;border-collapse:collapse"><thead><tr><th>Stan setu</th>'+vs.map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>';
+      for(const k of ['baseline',...Object.keys(d.variants[vs[0]].rows)]){
+        h+='<tr><th style="text-align:left;padding:8px">'+k+'</th>';
+        for(const v of vs){const a=k==='baseline'?d.variants[v].baseline:d.variants[v].rows[k];h+='<td style="padding:8px;border-top:1px solid #8885"><strong>'+pct(a.wr)+'</strong> ('+a.wins+'/'+a.n+')<br>Wilson: '+ci(a.wilson)+'<br>ROI: '+pct(a.roi)+'<br>Bootstrap ROI: '+ci(a.bootstrap)+'<br>Sety: '+a.sets+'</td>';}
+        h+='</tr>';
+      }
+      el.innerHTML=h+'</tbody></table><p>RESEARCH: mała próba; brak automatycznych decyzji. Bootstrap 10 000 losowań setów, nominalne 95%; brak przedziału przy mniej niż dwóch setach.</p>';
+    }catch(e){el.textContent='CONDITIONAL WR: dane niedostępne ('+e.message+')';}
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render);else render();
+})();

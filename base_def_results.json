@@ -967,5 +967,223 @@
       "status": "LOSS",
       "profit_1u": -1.0
     }
-  ]
+  ],
+  "conditional_wr": {
+    "version": "V1",
+    "scope": "PROSPECTIVE LOCK",
+    "set_rule": "LOCK batch proxy: adjacent timestamps <=60 seconds; slate date order, not actual settlement order",
+    "bootstrap_iterations": 10000,
+    "variants": {
+      "TOP3_DEF": {
+        "baseline": {
+          "n": 4,
+          "wins": 1,
+          "wr": 0.25,
+          "wilson": [
+            0.04558726080970238,
+            0.6993581574175893
+          ],
+          "roi": 1.5456199999999995,
+          "bootstrap": null,
+          "sets": 1
+        },
+        "rows": {
+          "WIN": {
+            "n": 1,
+            "wins": 0,
+            "wr": 0.0,
+            "wilson": [
+              0,
+              0.7934506856227534
+            ],
+            "roi": -1.0,
+            "bootstrap": null,
+            "sets": 1
+          },
+          "LOSS": {
+            "n": 2,
+            "wins": 0,
+            "wr": 0.0,
+            "wilson": [
+              0,
+              0.6576197724933345
+            ],
+            "roi": -1.0,
+            "bootstrap": null,
+            "sets": 1
+          },
+          "LOSS → LOSS": {
+            "n": 1,
+            "wins": 0,
+            "wr": 0.0,
+            "wilson": [
+              0,
+              0.7934506856227534
+            ],
+            "roi": -1.0,
+            "bootstrap": null,
+            "sets": 1
+          },
+          "LOSS → LOSS → LOSS": {
+            "n": 0,
+            "wins": 0,
+            "wr": null,
+            "wilson": null,
+            "roi": null,
+            "bootstrap": null,
+            "sets": 0
+          },
+          "WIN → WIN": {
+            "n": 0,
+            "wins": 0,
+            "wr": null,
+            "wilson": null,
+            "roi": null,
+            "bootstrap": null,
+            "sets": 0
+          }
+        }
+      },
+      "TOP4_DEF": {
+        "baseline": {
+          "n": 4,
+          "wins": 1,
+          "wr": 0.25,
+          "wilson": [
+            0.04558726080970238,
+            0.6993581574175893
+          ],
+          "roi": 4.702188799999999,
+          "bootstrap": null,
+          "sets": 1
+        },
+        "rows": {
+          "WIN": {
+            "n": 1,
+            "wins": 0,
+            "wr": 0.0,
+            "wilson": [
+              0,
+              0.7934506856227534
+            ],
+            "roi": -1.0,
+            "bootstrap": null,
+            "sets": 1
+          },
+          "LOSS": {
+            "n": 2,
+            "wins": 0,
+            "wr": 0.0,
+            "wilson": [
+              0,
+              0.6576197724933345
+            ],
+            "roi": -1.0,
+            "bootstrap": null,
+            "sets": 1
+          },
+          "LOSS → LOSS": {
+            "n": 1,
+            "wins": 0,
+            "wr": 0.0,
+            "wilson": [
+              0,
+              0.7934506856227534
+            ],
+            "roi": -1.0,
+            "bootstrap": null,
+            "sets": 1
+          },
+          "LOSS → LOSS → LOSS": {
+            "n": 0,
+            "wins": 0,
+            "wr": null,
+            "wilson": null,
+            "roi": null,
+            "bootstrap": null,
+            "sets": 0
+          },
+          "WIN → WIN": {
+            "n": 0,
+            "wins": 0,
+            "wr": null,
+            "wilson": null,
+            "roi": null,
+            "bootstrap": null,
+            "sets": 0
+          }
+        }
+      },
+      "TOP5_DEF": {
+        "baseline": {
+          "n": 4,
+          "wins": 1,
+          "wr": 0.25,
+          "wilson": [
+            0.04558726080970238,
+            0.6993581574175893
+          ],
+          "roi": 9.720114943999997,
+          "bootstrap": null,
+          "sets": 1
+        },
+        "rows": {
+          "WIN": {
+            "n": 1,
+            "wins": 0,
+            "wr": 0.0,
+            "wilson": [
+              0,
+              0.7934506856227534
+            ],
+            "roi": -1.0,
+            "bootstrap": null,
+            "sets": 1
+          },
+          "LOSS": {
+            "n": 2,
+            "wins": 0,
+            "wr": 0.0,
+            "wilson": [
+              0,
+              0.6576197724933345
+            ],
+            "roi": -1.0,
+            "bootstrap": null,
+            "sets": 1
+          },
+          "LOSS → LOSS": {
+            "n": 1,
+            "wins": 0,
+            "wr": 0.0,
+            "wilson": [
+              0,
+              0.7934506856227534
+            ],
+            "roi": -1.0,
+            "bootstrap": null,
+            "sets": 1
+          },
+          "LOSS → LOSS → LOSS": {
+            "n": 0,
+            "wins": 0,
+            "wr": null,
+            "wilson": null,
+            "roi": null,
+            "bootstrap": null,
+            "sets": 0
+          },
+          "WIN → WIN": {
+            "n": 0,
+            "wins": 0,
+            "wr": null,
+            "wilson": null,
+            "roi": null,
+            "bootstrap": null,
+            "sets": 0
+          }
+        }
+      }
+    }
+  }
 }
