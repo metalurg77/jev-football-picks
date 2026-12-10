@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "JEV VALUE AUTO V1 / Football-Data",
-  "generated_at": "2026-12-09T14:01:16+01:00",
+  "generated_at": "2026-12-10T14:01:14+01:00",
   "legs": [
     {
       "key": "2026-10-14|norwich - southampton|1x2|home",
@@ -5380,6 +5380,171 @@
       "choice": "HOME",
       "market": "1X2",
       "league": "I1",
+      "result": "WIN"
+    },
+    {
+      "key": "2026-12-08|aldershot - altrincham|1x2|away",
+      "date": "2026-12-08",
+      "profit": -1.0,
+      "odds": 2.19,
+      "match": "Aldershot - Altrincham",
+      "choice": "AWAY",
+      "market": "1X2",
+      "league": "EC",
+      "result": "LOSS"
+    },
+    {
+      "key": "2026-12-08|blackburn - norwich|1x2|away",
+      "date": "2026-12-08",
+      "profit": -1.0,
+      "odds": 2.05,
+      "match": "Blackburn - Norwich",
+      "choice": "AWAY",
+      "market": "1X2",
+      "league": "E1",
+      "result": "LOSS"
+    },
+    {
+      "key": "2026-12-08|eastleigh - hornchurch|1x2|home",
+      "date": "2026-12-08",
+      "profit": 1.22,
+      "odds": 2.22,
+      "match": "Eastleigh - Hornchurch",
+      "choice": "HOME",
+      "market": "1X2",
+      "league": "EC",
+      "result": "WIN"
+    },
+    {
+      "key": "2026-12-08|hartlepool - forest green|1x2|away",
+      "date": "2026-12-08",
+      "profit": -1.0,
+      "odds": 2.15,
+      "match": "Hartlepool - Forest Green",
+      "choice": "AWAY",
+      "market": "1X2",
+      "league": "EC",
+      "result": "LOSS"
+    },
+    {
+      "key": "2026-12-08|qpr - wolves|1x2|away",
+      "date": "2026-12-08",
+      "profit": 1.16,
+      "odds": 2.16,
+      "match": "QPR - Wolves",
+      "choice": "AWAY",
+      "market": "1X2",
+      "league": "E1",
+      "result": "WIN"
+    },
+    {
+      "key": "2026-12-08|sampdoria - modena|1x2|away",
+      "date": "2026-12-08",
+      "profit": -1.0,
+      "odds": 2.13,
+      "match": "Sampdoria - Modena",
+      "choice": "AWAY",
+      "market": "1X2",
+      "league": "I2",
+      "result": "LOSS"
+    },
+    {
+      "key": "2026-12-08|solihull - worthing|1x2|home",
+      "date": "2026-12-08",
+      "profit": 1.23,
+      "odds": 2.23,
+      "match": "Solihull - Worthing",
+      "choice": "HOME",
+      "market": "1X2",
+      "league": "EC",
+      "result": "WIN"
+    },
+    {
+      "key": "2026-12-08|west ham - middlesbrough|1x2|home",
+      "date": "2026-12-08",
+      "profit": -1.0,
+      "odds": 2.23,
+      "match": "West Ham - Middlesbrough",
+      "choice": "HOME",
+      "market": "1X2",
+      "league": "E1",
+      "result": "LOSS"
+    },
+    {
+      "key": "2026-12-09|andorra - mallorca|1x2|home",
+      "date": "2026-12-09",
+      "profit": 1.43,
+      "odds": 2.43,
+      "match": "Andorra - Mallorca",
+      "choice": "HOME",
+      "market": "1X2",
+      "league": "SP2",
+      "result": "WIN"
+    },
+    {
+      "key": "2026-12-09|arezzo - cesena|1x2|away",
+      "date": "2026-12-09",
+      "profit": -1.0,
+      "odds": 2.37,
+      "match": "Arezzo - Cesena",
+      "choice": "AWAY",
+      "market": "1X2",
+      "league": "I2",
+      "result": "LOSS"
+    },
+    {
+      "key": "2026-12-09|catanzaro - virtus entella|1x2|home",
+      "date": "2026-12-09",
+      "profit": 1.11,
+      "odds": 2.11,
+      "match": "Catanzaro - Virtus Entella",
+      "choice": "HOME",
+      "market": "1X2",
+      "league": "I2",
+      "result": "WIN"
+    },
+    {
+      "key": "2026-12-09|derby - bristol city|1x2|home",
+      "date": "2026-12-09",
+      "profit": 1.49,
+      "odds": 2.49,
+      "match": "Derby - Bristol City",
+      "choice": "HOME",
+      "market": "1X2",
+      "league": "E1",
+      "result": "WIN"
+    },
+    {
+      "key": "2026-12-09|empoli - sudtirol|1x2|home",
+      "date": "2026-12-09",
+      "profit": -1.0,
+      "odds": 2.42,
+      "match": "Empoli - Sudtirol",
+      "choice": "HOME",
+      "market": "1X2",
+      "league": "I2",
+      "result": "LOSS"
+    },
+    {
+      "key": "2026-12-09|lincoln - stoke|1x2|away",
+      "date": "2026-12-09",
+      "profit": -1.0,
+      "odds": 2.3,
+      "match": "Lincoln - Stoke",
+      "choice": "AWAY",
+      "market": "1X2",
+      "league": "E1",
+      "result": "LOSS"
+    },
+    {
+      "key": "2026-12-09|scunthorpe - fylde|1x2|away",
+      "date": "2026-12-09",
+      "profit": 1.24,
+      "odds": 2.24,
+      "match": "Scunthorpe - Fylde",
+      "choice": "AWAY",
+      "market": "1X2",
+      "league": "EC",
       "result": "WIN"
     }
   ]
