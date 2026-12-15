@@ -1,15 +1,22 @@
 {
-  "generated_at": "2026-12-14T14:01:05",
+  "generated_at": "2026-12-15T08:00:54",
   "summary": {
     "total": 1264,
-    "win": 86,
-    "loss": 1009,
-    "unsettled": 169,
+    "win": 96,
+    "loss": 1163,
+    "unsettled": 5,
     "TOP3": 428,
     "TOP4": 431,
     "TOP5": 405
   },
   "publications": [
+    {
+      "publication_id": "PUB_20261215_080048",
+      "published_at": "2026-12-15T08:00:48",
+      "source_generated_at": "2026-12-15T08:00:43",
+      "coupon_count": 0,
+      "items": []
+    },
     {
       "publication_id": "PUB_20261214_140058",
       "published_at": "2026-12-14T14:00:58",
@@ -11430,10 +11437,10 @@
       "league": "SP2",
       "variant": "TOP3",
       "combined_odds": 13.421772,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -11498,10 +11505,10 @@
       "league": "D1",
       "variant": "TOP3",
       "combined_odds": 5.351892,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -11566,10 +11573,10 @@
       "league": "G1",
       "variant": "TOP3",
       "combined_odds": 9.0252,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -11634,10 +11641,10 @@
       "league": "G1",
       "variant": "TOP4",
       "combined_odds": 12.274272,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 1,
       "legs_count": 4,
       "legs": [
         {
@@ -11715,10 +11722,10 @@
       "league": "B1",
       "variant": "TOP3",
       "combined_odds": 4.098836,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -11778,10 +11785,10 @@
       "league": "E0",
       "variant": "TOP3",
       "combined_odds": 7.195943999999999,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -11841,10 +11848,10 @@
       "league": "I1",
       "variant": "TOP3",
       "combined_odds": 5.11224,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -11904,10 +11911,10 @@
       "league": "I1",
       "variant": "TOP4",
       "combined_odds": 11.50254,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -11980,10 +11987,10 @@
       "league": "P1",
       "variant": "TOP3",
       "combined_odds": 9.554658000000002,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -12043,10 +12050,10 @@
       "league": "P1",
       "variant": "TOP4",
       "combined_odds": 14.809719900000005,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -12119,10 +12126,10 @@
       "league": "P1",
       "variant": "TOP5",
       "combined_odds": 21.918385452000003,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -12208,10 +12215,10 @@
       "league": "SP1",
       "variant": "TOP3",
       "combined_odds": 9.594374999999998,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -12271,10 +12278,10 @@
       "league": "SP1",
       "variant": "TOP4",
       "combined_odds": 12.184856249999998,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -12347,10 +12354,10 @@
       "league": "SP2",
       "variant": "TOP4",
       "combined_odds": 24.42762504,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -12423,10 +12430,10 @@
       "league": "SP2",
       "variant": "TOP5",
       "combined_odds": 41.526962568,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -12512,10 +12519,10 @@
       "league": "SP2",
       "variant": "TOP3",
       "combined_odds": 10.658466,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -12585,10 +12592,10 @@
       "league": "D2",
       "variant": "TOP3",
       "combined_odds": 7.802189999999999,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -12653,10 +12660,10 @@
       "league": "SP2",
       "variant": "TOP4",
       "combined_odds": 25.36714908,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -12734,10 +12741,10 @@
       "league": "B1",
       "variant": "TOP3",
       "combined_odds": 6.0965880000000015,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -12797,10 +12804,10 @@
       "league": "B1",
       "variant": "TOP4",
       "combined_odds": 7.254939720000001,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 1,
       "legs_count": 4,
       "legs": [
         {
@@ -12873,10 +12880,10 @@
       "league": "E0",
       "variant": "TOP3",
       "combined_odds": 8.767472,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -12936,10 +12943,10 @@
       "league": "E0",
       "variant": "TOP4",
       "combined_odds": 15.25540128,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -13012,10 +13019,10 @@
       "league": "E0",
       "variant": "TOP5",
       "combined_odds": 25.7816281632,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -13101,10 +13108,10 @@
       "league": "F1",
       "variant": "TOP3",
       "combined_odds": 12.378625,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -13164,10 +13171,10 @@
       "league": "I1",
       "variant": "TOP3",
       "combined_odds": 6.074544,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -13227,10 +13234,10 @@
       "league": "I1",
       "variant": "TOP4",
       "combined_odds": 10.3267248,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -13303,10 +13310,10 @@
       "league": "I1",
       "variant": "TOP5",
       "combined_odds": 14.147612976000003,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -13392,10 +13399,10 @@
       "league": "I2",
       "variant": "TOP3",
       "combined_odds": 6.303059999999999,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -13455,10 +13462,10 @@
       "league": "I2",
       "variant": "TOP4",
       "combined_odds": 10.2739878,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -13531,10 +13538,10 @@
       "league": "I2",
       "variant": "TOP5",
       "combined_odds": 17.876738771999996,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 4,
       "legs_count": 5,
       "legs": [
         {
@@ -13620,10 +13627,10 @@
       "league": "N1",
       "variant": "TOP3",
       "combined_odds": 7.332000000000001,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -13683,10 +13690,10 @@
       "league": "N1",
       "variant": "TOP4",
       "combined_odds": 9.824880000000002,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -13759,10 +13766,10 @@
       "league": "N1",
       "variant": "TOP5",
       "combined_odds": 11.4951096,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -13848,10 +13855,10 @@
       "league": "P1",
       "variant": "TOP3",
       "combined_odds": 9.554658,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -13911,10 +13918,10 @@
       "league": "P1",
       "variant": "TOP4",
       "combined_odds": 14.8097199,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -13987,10 +13994,10 @@
       "league": "P1",
       "variant": "TOP5",
       "combined_odds": 21.918385452000003,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -14076,10 +14083,10 @@
       "league": "SP1",
       "variant": "TOP3",
       "combined_odds": 8.991299999999997,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -14139,10 +14146,10 @@
       "league": "SP1",
       "variant": "TOP4",
       "combined_odds": 15.734774999999996,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -14215,10 +14222,10 @@
       "league": "SP1",
       "variant": "TOP5",
       "combined_odds": 19.983164249999994,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -14304,10 +14311,10 @@
       "league": "SP2",
       "variant": "TOP5",
       "combined_odds": 46.168211325600005,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -14393,9 +14400,9 @@
       "league": "T1",
       "variant": "TOP3",
       "combined_odds": 5.691888,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
+      "status": "WIN",
+      "profit_1u": 4.691888,
+      "won_legs": 3,
       "lost_legs": 0,
       "legs_count": 3,
       "legs": [
@@ -14456,9 +14463,9 @@
       "league": "T1",
       "variant": "TOP4",
       "combined_odds": 8.36707536,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
+      "status": "WIN",
+      "profit_1u": 7.367075359999999,
+      "won_legs": 4,
       "lost_legs": 0,
       "legs_count": 4,
       "legs": [
@@ -14532,10 +14539,10 @@
       "league": "T1",
       "variant": "TOP5",
       "combined_odds": 11.8812470112,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 4,
+      "lost_legs": 1,
       "legs_count": 5,
       "legs": [
         {
@@ -14621,10 +14628,10 @@
       "league": "B1",
       "variant": "TOP3",
       "combined_odds": 10.633386,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -14694,10 +14701,10 @@
       "league": "B1",
       "variant": "TOP4",
       "combined_odds": 18.82109322,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -14780,10 +14787,10 @@
       "league": "B1",
       "variant": "TOP5",
       "combined_odds": 31.6194366096,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -14879,10 +14886,10 @@
       "league": "E0",
       "variant": "TOP3",
       "combined_odds": 10.0647,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -14952,10 +14959,10 @@
       "league": "E0",
       "variant": "TOP4",
       "combined_odds": 20.1294,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -15038,10 +15045,10 @@
       "league": "E0",
       "variant": "TOP5",
       "combined_odds": 39.453624,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -15137,10 +15144,10 @@
       "league": "E2",
       "variant": "TOP3",
       "combined_odds": 9.085824,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -15210,10 +15217,10 @@
       "league": "F1",
       "variant": "TOP3",
       "combined_odds": 13.92237,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -15283,10 +15290,10 @@
       "league": "F1",
       "variant": "TOP4",
       "combined_odds": 26.3132793,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 4,
       "legs_count": 4,
       "legs": [
         {
@@ -15369,10 +15376,10 @@
       "league": "G1",
       "variant": "TOP3",
       "combined_odds": 10.331369999999998,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -15442,10 +15449,10 @@
       "league": "G1",
       "variant": "TOP4",
       "combined_odds": 19.2163482,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 1,
       "legs_count": 4,
       "legs": [
         {
@@ -15523,10 +15530,10 @@
       "league": "G1",
       "variant": "TOP5",
       "combined_odds": 34.58942676,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 4,
+      "lost_legs": 1,
       "legs_count": 5,
       "legs": [
         {
@@ -15617,10 +15624,10 @@
       "league": "N1",
       "variant": "TOP3",
       "combined_odds": 10.585575,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -15685,10 +15692,10 @@
       "league": "N1",
       "variant": "TOP4",
       "combined_odds": 17.67791025,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -15766,10 +15773,10 @@
       "league": "N1",
       "variant": "TOP5",
       "combined_odds": 28.284656400000003,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 4,
       "legs_count": 5,
       "legs": [
         {
@@ -15860,10 +15867,10 @@
       "league": "SC0",
       "variant": "TOP3",
       "combined_odds": 7.240428,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -15933,10 +15940,10 @@
       "league": "SC0",
       "variant": "TOP4",
       "combined_odds": 11.00545056,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -16019,10 +16026,10 @@
       "league": "SC2",
       "variant": "TOP3",
       "combined_odds": 6.4824,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -16092,10 +16099,10 @@
       "league": "SC2",
       "variant": "TOP4",
       "combined_odds": 9.39948,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -16178,10 +16185,10 @@
       "league": "SC2",
       "variant": "TOP5",
       "combined_odds": 13.9112304,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -16277,10 +16284,10 @@
       "league": "D1",
       "variant": "TOP3",
       "combined_odds": 9.285492,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -16345,10 +16352,10 @@
       "league": "D1",
       "variant": "TOP4",
       "combined_odds": 16.899595440000002,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -16426,10 +16433,10 @@
       "league": "D1",
       "variant": "TOP5",
       "combined_odds": 29.405296065600005,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 4,
       "legs_count": 5,
       "legs": [
         {
@@ -16520,10 +16527,10 @@
       "league": "E3",
       "variant": "TOP3",
       "combined_odds": 10.38849,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -16588,10 +16595,10 @@
       "league": "E3",
       "variant": "TOP4",
       "combined_odds": 19.6342461,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -16669,10 +16676,10 @@
       "league": "I1",
       "variant": "TOP3",
       "combined_odds": 9.22029,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -16737,10 +16744,10 @@
       "league": "SC1",
       "variant": "TOP3",
       "combined_odds": 4.578472,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -16805,10 +16812,10 @@
       "league": "SC1",
       "variant": "TOP4",
       "combined_odds": 6.04358304,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -16886,9 +16893,9 @@
       "league": "T1",
       "variant": "TOP3",
       "combined_odds": 4.808663999999999,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
+      "status": "WIN",
+      "profit_1u": 3.808664,
+      "won_legs": 3,
       "lost_legs": 0,
       "legs_count": 3,
       "legs": [
@@ -16954,10 +16961,10 @@
       "league": "D2",
       "variant": "TOP4",
       "combined_odds": 13.7318544,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 1,
       "legs_count": 4,
       "legs": [
         {
@@ -17030,10 +17037,10 @@
       "league": "E1",
       "variant": "TOP3",
       "combined_odds": 10.694208,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -17093,10 +17100,10 @@
       "league": "E1",
       "variant": "TOP4",
       "combined_odds": 21.49535808,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 4,
       "legs_count": 4,
       "legs": [
         {
@@ -17169,10 +17176,10 @@
       "league": "E1",
       "variant": "TOP5",
       "combined_odds": 51.3739058112,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 4,
       "legs_count": 5,
       "legs": [
         {
@@ -17258,10 +17265,10 @@
       "league": "E2",
       "variant": "TOP4",
       "combined_odds": 14.80989312,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -17334,10 +17341,10 @@
       "league": "E2",
       "variant": "TOP5",
       "combined_odds": 25.3249172352,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -17423,10 +17430,10 @@
       "league": "E3",
       "variant": "TOP5",
       "combined_odds": 32.789190987000005,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -17512,10 +17519,10 @@
       "league": "F1",
       "variant": "TOP5",
       "combined_odds": 61.83620635500001,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 4,
       "legs_count": 5,
       "legs": [
         {
@@ -17601,10 +17608,10 @@
       "league": "I1",
       "variant": "TOP4",
       "combined_odds": 15.4900872,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -17677,10 +17684,10 @@
       "league": "I1",
       "variant": "TOP5",
       "combined_odds": 26.33314824,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -17766,10 +17773,10 @@
       "league": "I2",
       "variant": "TOP3",
       "combined_odds": 7.298279999999999,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -17829,10 +17836,10 @@
       "league": "I2",
       "variant": "TOP4",
       "combined_odds": 13.0639212,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -17905,10 +17912,10 @@
       "league": "I2",
       "variant": "TOP5",
       "combined_odds": 22.339305252,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -17994,10 +18001,10 @@
       "league": "P1",
       "variant": "TOP3",
       "combined_odds": 12.128970000000002,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -18057,10 +18064,10 @@
       "league": "P1",
       "variant": "TOP4",
       "combined_odds": 23.40891210000001,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -18133,10 +18140,10 @@
       "league": "P1",
       "variant": "TOP5",
       "combined_odds": 38.85879408600001,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -18222,10 +18229,10 @@
       "league": "SC3",
       "variant": "TOP3",
       "combined_odds": 9.308572000000002,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -18285,10 +18292,10 @@
       "league": "SC3",
       "variant": "TOP4",
       "combined_odds": 14.986800920000004,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -18361,10 +18368,10 @@
       "league": "SC3",
       "variant": "TOP5",
       "combined_odds": 20.831653278800005,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -18450,10 +18457,10 @@
       "league": "SP1",
       "variant": "TOP3",
       "combined_odds": 8.936474999999998,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -18513,10 +18520,10 @@
       "league": "SP1",
       "variant": "TOP4",
       "combined_odds": 15.638831249999996,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -18589,10 +18596,10 @@
       "league": "SP1",
       "variant": "TOP5",
       "combined_odds": 25.64768324999999,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -18678,10 +18685,10 @@
       "league": "SP2",
       "variant": "TOP5",
       "combined_odds": 64.9399016448,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 4,
       "legs_count": 5,
       "legs": [
         {
@@ -18767,9 +18774,9 @@
       "league": "T1",
       "variant": "TOP4",
       "combined_odds": 8.36707536,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
+      "status": "WIN",
+      "profit_1u": 7.367075359999999,
+      "won_legs": 4,
       "lost_legs": 0,
       "legs_count": 4,
       "legs": [
@@ -18843,9 +18850,9 @@
       "league": "T1",
       "variant": "TOP5",
       "combined_odds": 17.9055412704,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
+      "status": "WIN",
+      "profit_1u": 16.9055412704,
+      "won_legs": 5,
       "lost_legs": 0,
       "legs_count": 5,
       "legs": [
@@ -18932,10 +18939,10 @@
       "league": "E2",
       "variant": "TOP4",
       "combined_odds": 15.991050240000002,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -19013,10 +19020,10 @@
       "league": "SC3",
       "variant": "TOP3",
       "combined_odds": 7.003178000000001,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -19081,10 +19088,10 @@
       "league": "SC3",
       "variant": "TOP4",
       "combined_odds": 14.986800920000004,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -19162,10 +19169,10 @@
       "league": "SC3",
       "variant": "TOP5",
       "combined_odds": 20.831653278800005,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -19256,10 +19263,10 @@
       "league": "E1",
       "variant": "TOP3",
       "combined_odds": 12.411168,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -19319,10 +19326,10 @@
       "league": "E1",
       "variant": "TOP4",
       "combined_odds": 27.056346240000003,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 4,
       "legs_count": 4,
       "legs": [
         {
@@ -19395,10 +19402,10 @@
       "league": "E1",
       "variant": "TOP5",
       "combined_odds": 54.3832559424,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 5,
       "legs_count": 5,
       "legs": [
         {
@@ -19484,10 +19491,10 @@
       "league": "E2",
       "variant": "TOP5",
       "combined_odds": 26.225322393600003,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -19573,10 +19580,10 @@
       "league": "E3",
       "variant": "TOP5",
       "combined_odds": 36.912382668,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -19662,10 +19669,10 @@
       "league": "F1",
       "variant": "TOP5",
       "combined_odds": 46.048238775,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 5,
       "legs_count": 5,
       "legs": [
         {
@@ -19751,10 +19758,10 @@
       "league": "G1",
       "variant": "TOP4",
       "combined_odds": 18.596466,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 1,
       "legs_count": 4,
       "legs": [
         {
@@ -19827,10 +19834,10 @@
       "league": "G1",
       "variant": "TOP5",
       "combined_odds": 34.589426759999995,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 4,
+      "lost_legs": 1,
       "legs_count": 5,
       "legs": [
         {
@@ -19916,10 +19923,10 @@
       "league": "I1",
       "variant": "TOP4",
       "combined_odds": 15.674493,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -19992,10 +19999,10 @@
       "league": "I1",
       "variant": "TOP5",
       "combined_odds": 26.33314824,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -20081,10 +20088,10 @@
       "league": "I2",
       "variant": "TOP3",
       "combined_odds": 8.06652,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -20144,10 +20151,10 @@
       "league": "I2",
       "variant": "TOP4",
       "combined_odds": 15.729714,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -20220,10 +20227,10 @@
       "league": "I2",
       "variant": "TOP5",
       "combined_odds": 29.8864566,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -20309,10 +20316,10 @@
       "league": "N1",
       "variant": "TOP3",
       "combined_odds": 10.585575,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -20372,10 +20379,10 @@
       "league": "N1",
       "variant": "TOP4",
       "combined_odds": 17.67791025,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -20448,10 +20455,10 @@
       "league": "N1",
       "variant": "TOP5",
       "combined_odds": 28.284656400000003,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 4,
       "legs_count": 5,
       "legs": [
         {
@@ -20537,10 +20544,10 @@
       "league": "P1",
       "variant": "TOP3",
       "combined_odds": 10.497270000000002,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -20600,10 +20607,10 @@
       "league": "P1",
       "variant": "TOP4",
       "combined_odds": 23.40891210000001,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -20676,10 +20683,10 @@
       "league": "P1",
       "variant": "TOP5",
       "combined_odds": 38.85879408600001,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -20765,10 +20772,10 @@
       "league": "SP1",
       "variant": "TOP3",
       "combined_odds": 8.936474999999998,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -20828,10 +20835,10 @@
       "league": "SP1",
       "variant": "TOP4",
       "combined_odds": 23.4135645,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -20904,10 +20911,10 @@
       "league": "SP1",
       "variant": "TOP5",
       "combined_odds": 38.39824577999999,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -20993,10 +21000,10 @@
       "league": "SP2",
       "variant": "TOP4",
       "combined_odds": 25.36714908,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -21069,10 +21076,10 @@
       "league": "SP2",
       "variant": "TOP5",
       "combined_odds": 47.4365687796,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -21158,9 +21165,9 @@
       "league": "T1",
       "variant": "TOP4",
       "combined_odds": 8.70368184,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
+      "status": "WIN",
+      "profit_1u": 7.70368184,
+      "won_legs": 4,
       "lost_legs": 0,
       "legs_count": 4,
       "legs": [
@@ -21234,9 +21241,9 @@
       "league": "T1",
       "variant": "TOP5",
       "combined_odds": 15.1444064016,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
+      "status": "WIN",
+      "profit_1u": 14.1444064016,
+      "won_legs": 5,
       "lost_legs": 0,
       "legs_count": 5,
       "legs": [
@@ -21323,10 +21330,10 @@
       "league": "D1",
       "variant": "TOP3",
       "combined_odds": 11.082684,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -21386,10 +21393,10 @@
       "league": "D1",
       "variant": "TOP4",
       "combined_odds": 20.61379224,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 4,
       "legs_count": 4,
       "legs": [
         {
@@ -21462,10 +21469,10 @@
       "league": "D1",
       "variant": "TOP5",
       "combined_odds": 37.517101876800005,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 4,
       "legs_count": 5,
       "legs": [
         {
@@ -21551,10 +21558,10 @@
       "league": "D2",
       "variant": "TOP3",
       "combined_odds": 8.350451999999999,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -21614,10 +21621,10 @@
       "league": "D2",
       "variant": "TOP4",
       "combined_odds": 16.116372359999996,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -21690,10 +21697,10 @@
       "league": "D2",
       "variant": "TOP5",
       "combined_odds": 29.815288866,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -21779,10 +21786,10 @@
       "league": "E1",
       "variant": "TOP3",
       "combined_odds": 14.239598999999997,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -21842,10 +21849,10 @@
       "league": "E1",
       "variant": "TOP4",
       "combined_odds": 31.89670176,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 4,
       "legs_count": 4,
       "legs": [
         {
@@ -21918,10 +21925,10 @@
       "league": "E1",
       "variant": "TOP5",
       "combined_odds": 69.5348098368,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 5,
       "legs_count": 5,
       "legs": [
         {
@@ -22007,10 +22014,10 @@
       "league": "E2",
       "variant": "TOP5",
       "combined_odds": 37.0992365568,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -22096,10 +22103,10 @@
       "league": "E3",
       "variant": "TOP3",
       "combined_odds": 10.27971,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -22159,10 +22166,10 @@
       "league": "E3",
       "variant": "TOP4",
       "combined_odds": 19.6342461,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -22235,10 +22242,10 @@
       "league": "E3",
       "variant": "TOP5",
       "combined_odds": 36.912382668,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -22324,10 +22331,10 @@
       "league": "F1",
       "variant": "TOP5",
       "combined_odds": 48.679566705000006,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 5,
       "legs_count": 5,
       "legs": [
         {
@@ -22413,10 +22420,10 @@
       "league": "F2",
       "variant": "TOP3",
       "combined_odds": 10.763095000000002,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -22476,10 +22483,10 @@
       "league": "F2",
       "variant": "TOP4",
       "combined_odds": 22.925392350000003,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -22552,10 +22559,10 @@
       "league": "F2",
       "variant": "TOP5",
       "combined_odds": 40.5779444595,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 4,
       "legs_count": 5,
       "legs": [
         {
@@ -22641,10 +22648,10 @@
       "league": "I1",
       "variant": "TOP3",
       "combined_odds": 11.48673,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 2,
       "legs_count": 3,
       "legs": [
         {
@@ -22704,10 +22711,10 @@
       "league": "I1",
       "variant": "TOP4",
       "combined_odds": 20.5612467,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -22780,10 +22787,10 @@
       "league": "I1",
       "variant": "TOP5",
       "combined_odds": 34.542894456,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -22869,10 +22876,10 @@
       "league": "I2",
       "variant": "TOP3",
       "combined_odds": 8.1081,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -22932,10 +22939,10 @@
       "league": "I2",
       "variant": "TOP4",
       "combined_odds": 15.729714,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -23008,10 +23015,10 @@
       "league": "I2",
       "variant": "TOP5",
       "combined_odds": 29.8864566,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 3,
       "legs_count": 5,
       "legs": [
         {
@@ -23097,10 +23104,10 @@
       "league": "P1",
       "variant": "TOP3",
       "combined_odds": 13.488720000000002,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -23160,10 +23167,10 @@
       "league": "P1",
       "variant": "TOP4",
       "combined_odds": 26.03322960000001,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 3,
       "legs_count": 4,
       "legs": [
         {
@@ -23236,10 +23243,10 @@
       "league": "P1",
       "variant": "TOP5",
       "combined_odds": 58.054102008000015,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 4,
       "legs_count": 5,
       "legs": [
         {
@@ -23325,10 +23332,10 @@
       "league": "SC1",
       "variant": "TOP3",
       "combined_odds": 5.561768,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 1,
       "legs_count": 3,
       "legs": [
         {
@@ -23388,10 +23395,10 @@
       "league": "SC1",
       "variant": "TOP4",
       "combined_odds": 8.28703432,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 2,
+      "lost_legs": 2,
       "legs_count": 4,
       "legs": [
         {
@@ -23464,10 +23471,10 @@
       "league": "SC1",
       "variant": "TOP5",
       "combined_odds": 10.9388853024,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 3,
+      "lost_legs": 2,
       "legs_count": 5,
       "legs": [
         {
@@ -23553,10 +23560,10 @@
       "league": "SP1",
       "variant": "TOP3",
       "combined_odds": 10.526399999999995,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {
@@ -23616,10 +23623,10 @@
       "league": "SP1",
       "variant": "TOP4",
       "combined_odds": 27.579167999999992,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 4,
       "legs_count": 4,
       "legs": [
         {
@@ -23692,10 +23699,10 @@
       "league": "SP1",
       "variant": "TOP5",
       "combined_odds": 44.95404383999998,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
+      "status": "LOSS",
+      "profit_1u": -1.0,
+      "won_legs": 1,
+      "lost_legs": 4,
       "legs_count": 5,
       "legs": [
         {
@@ -23781,10 +23788,10 @@
       "league": "SP2",
       "variant": "TOP4",
       "combined_odds": 27.285672960000003,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 4,
       "legs_count": 4,
       "legs": [
         {
@@ -23857,10 +23864,10 @@
       "league": "SP2",
       "variant": "TOP5",
       "combined_odds": 51.2970651648,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 5,
       "legs_count": 5,
       "legs": [
         {
@@ -23946,9 +23953,9 @@
       "league": "T1",
       "variant": "TOP3",
       "combined_odds": 5.7246,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
+      "status": "WIN",
+      "profit_1u": 4.7246,
+      "won_legs": 3,
       "lost_legs": 0,
       "legs_count": 3,
       "legs": [
@@ -24009,9 +24016,9 @@
       "league": "T1",
       "variant": "TOP4",
       "combined_odds": 10.361526,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
+      "status": "WIN",
+      "profit_1u": 9.361526,
+      "won_legs": 4,
       "lost_legs": 0,
       "legs_count": 4,
       "legs": [
@@ -24085,9 +24092,9 @@
       "league": "T1",
       "variant": "TOP5",
       "combined_odds": 15.23144322,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
+      "status": "WIN",
+      "profit_1u": 14.23144322,
+      "won_legs": 5,
       "lost_legs": 0,
       "legs_count": 5,
       "legs": [
