@@ -1,7 +1,7 @@
 {
   "strategy_id": "BASE_DEF_V1",
   "status": "RESEARCH",
-  "generated_utc": "2026-12-17T07:01:37.828395+00:00",
+  "generated_utc": "2026-12-17T13:01:27.035927+00:00",
   "result_source": "Football-Data",
   "metrics": {
     "TOP3_DEF": {
@@ -2354,10 +2354,10 @@
           "market_probability": 0.4284093414854164,
           "def_value": 1.4,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "HOME",
+          "status": "LOSS",
           "final_score": "1-0",
-          "result_date": "2026-12-15",
-          "status": "LOSS"
+          "actual_outcome": "HOME",
+          "result_date": "2026-12-15"
         },
         {
           "league": "E3",
@@ -2370,10 +2370,10 @@
           "market_probability": 0.4357257219020992,
           "def_value": 1.8,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "HOME",
+          "status": "LOSS",
           "final_score": "2-1",
-          "result_date": "2026-12-15",
-          "status": "LOSS"
+          "actual_outcome": "HOME",
+          "result_date": "2026-12-15"
         },
         {
           "league": "E2",
@@ -2386,10 +2386,10 @@
           "market_probability": 0.4634979381561062,
           "def_value": 1.0,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "DRAW",
+          "status": "LOSS",
           "final_score": "1-1",
-          "result_date": "2026-12-15",
-          "status": "LOSS"
+          "actual_outcome": "DRAW",
+          "result_date": "2026-12-15"
         }
       ],
       "status": "LOSS",
@@ -2414,10 +2414,10 @@
           "market_probability": 0.4284093414854164,
           "def_value": 1.4,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "HOME",
+          "status": "LOSS",
           "final_score": "1-0",
-          "result_date": "2026-12-15",
-          "status": "LOSS"
+          "actual_outcome": "HOME",
+          "result_date": "2026-12-15"
         },
         {
           "league": "E3",
@@ -2430,10 +2430,10 @@
           "market_probability": 0.4357257219020992,
           "def_value": 1.8,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "HOME",
+          "status": "LOSS",
           "final_score": "2-1",
-          "result_date": "2026-12-15",
-          "status": "LOSS"
+          "actual_outcome": "HOME",
+          "result_date": "2026-12-15"
         },
         {
           "league": "E2",
@@ -2446,10 +2446,10 @@
           "market_probability": 0.4634979381561062,
           "def_value": 1.0,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "DRAW",
+          "status": "LOSS",
           "final_score": "1-1",
-          "result_date": "2026-12-15",
-          "status": "LOSS"
+          "actual_outcome": "DRAW",
+          "result_date": "2026-12-15"
         },
         {
           "league": "SC2",
@@ -2462,10 +2462,10 @@
           "market_probability": 0.4930432346624334,
           "def_value": 2.0,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "AWAY",
+          "status": "WIN",
           "final_score": "1-2",
-          "result_date": "2026-12-15",
-          "status": "WIN"
+          "actual_outcome": "AWAY",
+          "result_date": "2026-12-15"
         }
       ],
       "status": "LOSS",
@@ -2490,10 +2490,10 @@
           "market_probability": 0.4284093414854164,
           "def_value": 1.4,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "HOME",
+          "status": "LOSS",
           "final_score": "1-0",
-          "result_date": "2026-12-15",
-          "status": "LOSS"
+          "actual_outcome": "HOME",
+          "result_date": "2026-12-15"
         },
         {
           "league": "E3",
@@ -2506,10 +2506,10 @@
           "market_probability": 0.4357257219020992,
           "def_value": 1.8,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "HOME",
+          "status": "LOSS",
           "final_score": "2-1",
-          "result_date": "2026-12-15",
-          "status": "LOSS"
+          "actual_outcome": "HOME",
+          "result_date": "2026-12-15"
         },
         {
           "league": "E2",
@@ -2522,10 +2522,10 @@
           "market_probability": 0.4634979381561062,
           "def_value": 1.0,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "DRAW",
+          "status": "LOSS",
           "final_score": "1-1",
-          "result_date": "2026-12-15",
-          "status": "LOSS"
+          "actual_outcome": "DRAW",
+          "result_date": "2026-12-15"
         },
         {
           "league": "SC2",
@@ -2538,10 +2538,10 @@
           "market_probability": 0.4930432346624334,
           "def_value": 2.0,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "AWAY",
+          "status": "WIN",
           "final_score": "1-2",
-          "result_date": "2026-12-15",
-          "status": "WIN"
+          "actual_outcome": "AWAY",
+          "result_date": "2026-12-15"
         },
         {
           "league": "SC3",
@@ -2554,10 +2554,10 @@
           "market_probability": 0.5202322693740413,
           "def_value": 2.0,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "HOME",
+          "status": "WIN",
           "final_score": "3-2",
-          "result_date": "2026-12-15",
-          "status": "WIN"
+          "actual_outcome": "HOME",
+          "result_date": "2026-12-15"
         }
       ],
       "status": "LOSS",
