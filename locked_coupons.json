@@ -1,15 +1,22 @@
 {
-  "generated_at": "2026-12-16T14:01:00",
+  "generated_at": "2026-12-17T08:01:26",
   "summary": {
     "total": 1265,
     "win": 96,
-    "loss": 1163,
-    "unsettled": 6,
+    "loss": 1164,
+    "unsettled": 5,
     "TOP3": 429,
     "TOP4": 431,
     "TOP5": 405
   },
   "publications": [
+    {
+      "publication_id": "PUB_20261217_080118",
+      "published_at": "2026-12-17T08:01:18",
+      "source_generated_at": "2026-12-17T08:01:12",
+      "coupon_count": 0,
+      "items": []
+    },
     {
       "publication_id": "PUB_20261216_140053",
       "published_at": "2026-12-16T14:00:53",
@@ -11465,10 +11472,10 @@
       "league": "E2",
       "variant": "TOP3",
       "combined_odds": 10.031909999999996,
-      "status": "UNSETTLED",
-      "profit_1u": null,
+      "status": "LOSS",
+      "profit_1u": -1.0,
       "won_legs": 0,
-      "lost_legs": 0,
+      "lost_legs": 3,
       "legs_count": 3,
       "legs": [
         {

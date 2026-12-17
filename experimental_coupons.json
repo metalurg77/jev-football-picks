@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T14:00:49",
-  "source": "20261216_080014_EXP_FILTERED_TOP2_coupons.csv",
+  "generated_at": "2026-12-17T08:01:13",
+  "source": "20261217_080019_EXP_FILTERED_TOP2_coupons.csv",
   "experimental": true,
   "strategy": {
     "market": "1X2",
@@ -13,8 +13,8 @@
   },
   "coupons": [
     {
-      "coupon_run": "20261216_080014",
-      "coupon_id": "EXP_20261216_080014_20261217_SINGLE_001",
+      "coupon_run": "20261217_080019",
+      "coupon_id": "EXP_20261217_080019_20261217_SINGLE_001",
       "coupon_league": "GLOBAL",
       "coupon_variant": "GLOBAL_FILT_SINGLE",
       "coupon_leg_no": 1,
