@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:01:35",
+  "generated_at": "2026-12-21T14:01:00",
   "summary": {
     "total": 1405,
     "win": 96,
@@ -10,6 +10,13 @@
     "TOP5": 449
   },
   "publications": [
+    {
+      "publication_id": "PUB_20261221_140052",
+      "published_at": "2026-12-21T14:00:52",
+      "source_generated_at": "2026-12-21T14:00:47",
+      "coupon_count": 0,
+      "items": []
+    },
     {
       "publication_id": "PUB_20261221_080125",
       "published_at": "2026-12-21T08:01:25",
