@@ -1,55 +1,55 @@
 {
   "strategy_id": "BASE_DEF_V1",
   "status": "RESEARCH",
-  "generated_utc": "2026-12-24T07:01:12.928086+00:00",
+  "generated_utc": "2026-12-24T13:01:16.990651+00:00",
   "result_source": "Football-Data",
   "metrics": {
     "TOP3_DEF": {
       "total": 17,
-      "settled": 15,
-      "pending": 2,
+      "settled": 17,
+      "pending": 0,
       "wins": 2,
-      "losses": 13,
-      "win_rate": 0.13333333333333333,
-      "roi": 0.14133213333333317,
-      "profit_1u": 2.1199819999999976,
-      "profit_factor": 1.163075538461538,
+      "losses": 15,
+      "win_rate": 0.11764705882352941,
+      "roi": 0.007057764705882211,
+      "profit_1u": 0.11998199999999759,
+      "profit_factor": 1.0079987999999998,
       "max_drawdown_daily_1u": 13.0
     },
     "TOP4_DEF": {
       "total": 16,
-      "settled": 15,
-      "pending": 1,
+      "settled": 16,
+      "pending": 0,
       "wins": 2,
-      "losses": 13,
-      "win_rate": 0.13333333333333333,
-      "roi": 1.0339588279999998,
-      "profit_1u": 15.509382419999998,
-      "profit_factor": 2.1930294169230766,
+      "losses": 14,
+      "win_rate": 0.125,
+      "roi": 0.9068364012499999,
+      "profit_1u": 14.509382419999998,
+      "profit_factor": 2.0363844585714284,
       "max_drawdown_daily_1u": 13.0
     },
     "TOP5_DEF": {
       "total": 15,
-      "settled": 14,
-      "pending": 1,
+      "settled": 15,
+      "pending": 0,
       "wins": 1,
-      "losses": 13,
-      "win_rate": 0.07142857142857142,
-      "roi": 2.062889983999999,
-      "profit_1u": 28.880459775999988,
-      "profit_factor": 3.221573828923076,
-      "max_drawdown_daily_1u": 13.0
+      "losses": 14,
+      "win_rate": 0.06666666666666667,
+      "roi": 1.8586973183999993,
+      "profit_1u": 27.880459775999988,
+      "profit_factor": 2.991461412571428,
+      "max_drawdown_daily_1u": 14.0
     },
     "ALL_DEF": {
       "total": 48,
-      "settled": 44,
-      "pending": 4,
+      "settled": 48,
+      "pending": 0,
       "wins": 5,
-      "losses": 39,
-      "win_rate": 0.11363636363636363,
-      "roi": 1.0570414589999997,
-      "profit_1u": 46.50982419599998,
-      "profit_factor": 2.1925595947692305,
+      "losses": 43,
+      "win_rate": 0.10416666666666667,
+      "roi": 0.8856213374166663,
+      "profit_1u": 42.50982419599998,
+      "profit_factor": 1.988600562697674,
       "max_drawdown_daily_1u": 39.0
     }
   },
@@ -3402,10 +3402,10 @@
           "market_probability": 0.6481258527971748,
           "def_value": 0.8,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "HOME",
+          "final_score": "3-2",
+          "result_date": "2026-12-22",
+          "status": "WIN"
         },
         {
           "league": "E2",
@@ -3418,10 +3418,10 @@
           "market_probability": 0.4580271334247885,
           "def_value": 0.6,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "DRAW",
+          "final_score": "1-1",
+          "result_date": "2026-12-22",
+          "status": "LOSS"
         },
         {
           "league": "P1",
@@ -3434,14 +3434,14 @@
           "market_probability": 0.7965361305979551,
           "def_value": 2.4,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "HOME",
+          "final_score": "3-1",
+          "result_date": "2026-12-22",
+          "status": "WIN"
         }
       ],
-      "status": "PENDING",
-      "profit_1u": null
+      "status": "LOSS",
+      "profit_1u": -1.0
     },
     {
       "combined_odds": 5.128758,
@@ -3462,10 +3462,10 @@
           "market_probability": 0.5002433668597501,
           "def_value": 0.2,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "DRAW",
+          "final_score": "1-1",
+          "result_date": "2026-12-23",
+          "status": "LOSS"
         },
         {
           "league": "SC1",
@@ -3478,10 +3478,10 @@
           "market_probability": 0.5239703949145522,
           "def_value": 1.6,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "AWAY",
+          "final_score": "0-1",
+          "result_date": "2026-12-23",
+          "status": "WIN"
         },
         {
           "league": "SC1",
@@ -3494,14 +3494,14 @@
           "market_probability": 0.5605786618444847,
           "def_value": 0.2,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "HOME",
+          "final_score": "1-0",
+          "result_date": "2026-12-23",
+          "status": "WIN"
         }
       ],
-      "status": "PENDING",
-      "profit_1u": null
+      "status": "LOSS",
+      "profit_1u": -1.0
     },
     {
       "combined_odds": 7.795712160000001,
@@ -3522,10 +3522,10 @@
           "market_probability": 0.5002433668597501,
           "def_value": 0.2,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "DRAW",
+          "final_score": "1-1",
+          "result_date": "2026-12-23",
+          "status": "LOSS"
         },
         {
           "league": "SC1",
@@ -3538,10 +3538,10 @@
           "market_probability": 0.5239703949145522,
           "def_value": 1.6,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "AWAY",
+          "final_score": "0-1",
+          "result_date": "2026-12-23",
+          "status": "WIN"
         },
         {
           "league": "SC1",
@@ -3554,10 +3554,10 @@
           "market_probability": 0.5605786618444847,
           "def_value": 0.2,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "HOME",
+          "final_score": "1-0",
+          "result_date": "2026-12-23",
+          "status": "WIN"
         },
         {
           "league": "SC3",
@@ -3570,14 +3570,14 @@
           "market_probability": 0.5952541912552658,
           "def_value": 1.2,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "AWAY",
+          "final_score": "0-4",
+          "result_date": "2026-12-23",
+          "status": "LOSS"
         }
       ],
-      "status": "PENDING",
-      "profit_1u": null
+      "status": "LOSS",
+      "profit_1u": -1.0
     },
     {
       "combined_odds": 8.4973262544,
@@ -3598,10 +3598,10 @@
           "market_probability": 0.5002433668597501,
           "def_value": 0.2,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "DRAW",
+          "final_score": "1-1",
+          "result_date": "2026-12-23",
+          "status": "LOSS"
         },
         {
           "league": "SC1",
@@ -3614,10 +3614,10 @@
           "market_probability": 0.5239703949145522,
           "def_value": 1.6,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "AWAY",
+          "final_score": "0-1",
+          "result_date": "2026-12-23",
+          "status": "WIN"
         },
         {
           "league": "SC1",
@@ -3630,10 +3630,10 @@
           "market_probability": 0.5605786618444847,
           "def_value": 0.2,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "HOME",
+          "final_score": "1-0",
+          "result_date": "2026-12-23",
+          "status": "WIN"
         },
         {
           "league": "SC3",
@@ -3646,10 +3646,10 @@
           "market_probability": 0.5952541912552658,
           "def_value": 1.2,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "AWAY",
+          "final_score": "0-4",
+          "result_date": "2026-12-23",
+          "status": "LOSS"
         },
         {
           "league": "SC2",
@@ -3662,14 +3662,14 @@
           "market_probability": 0.8353027778853976,
           "def_value": 5.0,
           "def_status": "ADVANTAGE",
-          "status": "PENDING",
-          "final_score": null,
-          "actual_outcome": null,
-          "result_date": null
+          "actual_outcome": "DRAW",
+          "final_score": "0-0",
+          "result_date": "2026-12-23",
+          "status": "LOSS"
         }
       ],
-      "status": "PENDING",
-      "profit_1u": null
+      "status": "LOSS",
+      "profit_1u": -1.0
     }
   ],
   "conditional_wr": {
@@ -3680,19 +3680,19 @@
     "variants": {
       "TOP3_DEF": {
         "baseline": {
-          "n": 15,
+          "n": 17,
           "wins": 2,
-          "wr": 0.13333333333333333,
+          "wr": 0.11764705882352941,
           "wilson": [
-            0.037361259103066535,
-            0.37881982832321587
+            0.032879773763793696,
+            0.34336350594885134
           ],
-          "roi": 0.14133213333333317,
+          "roi": 0.007057764705882211,
           "bootstrap": [
             -1.0,
-            1.0588732999999997
+            0.9022202222222219
           ],
-          "sets": 5
+          "sets": 6
         },
         "rows": {
           "WIN": {
@@ -3708,19 +3708,19 @@
             "sets": 1
           },
           "LOSS": {
-            "n": 9,
+            "n": 10,
             "wins": 1,
-            "wr": 0.1111111111111111,
+            "wr": 0.1,
             "wilson": [
-              0.019890887638545657,
-              0.43499970557664625
+              0.017876213095073618,
+              0.40415002679522893
             ],
-            "roi": -0.2291664444444445,
+            "roi": -0.30624980000000007,
             "bootstrap": [
               -1.0,
-              0.8920459999999999
+              0.7343755
             ],
-            "sets": 4
+            "sets": 5
           },
           "LOSS → LOSS": {
             "n": 5,
@@ -3765,19 +3765,19 @@
       },
       "TOP4_DEF": {
         "baseline": {
-          "n": 15,
+          "n": 16,
           "wins": 2,
-          "wr": 0.13333333333333333,
+          "wr": 0.125,
           "wilson": [
-            0.037361259103066535,
-            0.37881982832321587
+            0.03497748774324158,
+            0.3602282726575794
           ],
-          "roi": 1.0339588279999998,
+          "roi": 0.9068364012499999,
           "bootstrap": [
             -1.0,
-            3.2766415999999996
+            3.0250744470588233
           ],
-          "sets": 5
+          "sets": 6
         },
         "rows": {
           "WIN": {
@@ -3850,19 +3850,19 @@
       },
       "TOP5_DEF": {
         "baseline": {
-          "n": 14,
+          "n": 15,
           "wins": 1,
-          "wr": 0.07142857142857142,
+          "wr": 0.06666666666666667,
           "wilson": [
-            0.01272221524789141,
-            0.31468704424150273
+            0.011866895493268997,
+            0.29816529873779196
           ],
-          "roi": 2.062889983999999,
+          "roi": 1.8586973183999993,
           "bootstrap": [
             -1.0,
-            7.040086207999998
+            6.567139960470587
           ],
-          "sets": 5
+          "sets": 6
         },
         "rows": {
           "WIN": {
