@@ -1,13 +1,13 @@
 {
   "strategy_id": "BASE_DEF_V1",
   "status": "RESEARCH",
-  "generated_utc": "2026-12-24T13:01:16.990651+00:00",
+  "generated_utc": "2026-12-25T07:02:06.410760+00:00",
   "result_source": "Football-Data",
   "metrics": {
     "TOP3_DEF": {
-      "total": 17,
+      "total": 20,
       "settled": 17,
-      "pending": 0,
+      "pending": 3,
       "wins": 2,
       "losses": 15,
       "win_rate": 0.11764705882352941,
@@ -17,9 +17,9 @@
       "max_drawdown_daily_1u": 13.0
     },
     "TOP4_DEF": {
-      "total": 16,
+      "total": 18,
       "settled": 16,
-      "pending": 0,
+      "pending": 2,
       "wins": 2,
       "losses": 14,
       "win_rate": 0.125,
@@ -29,9 +29,9 @@
       "max_drawdown_daily_1u": 13.0
     },
     "TOP5_DEF": {
-      "total": 15,
+      "total": 17,
       "settled": 15,
-      "pending": 0,
+      "pending": 2,
       "wins": 1,
       "losses": 14,
       "win_rate": 0.06666666666666667,
@@ -41,9 +41,9 @@
       "max_drawdown_daily_1u": 14.0
     },
     "ALL_DEF": {
-      "total": 48,
+      "total": 55,
       "settled": 48,
-      "pending": 0,
+      "pending": 7,
       "wins": 5,
       "losses": 43,
       "win_rate": 0.10416666666666667,
@@ -3402,10 +3402,10 @@
           "market_probability": 0.6481258527971748,
           "def_value": 0.8,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "HOME",
+          "status": "WIN",
           "final_score": "3-2",
-          "result_date": "2026-12-22",
-          "status": "WIN"
+          "actual_outcome": "HOME",
+          "result_date": "2026-12-22"
         },
         {
           "league": "E2",
@@ -3418,10 +3418,10 @@
           "market_probability": 0.4580271334247885,
           "def_value": 0.6,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "DRAW",
+          "status": "LOSS",
           "final_score": "1-1",
-          "result_date": "2026-12-22",
-          "status": "LOSS"
+          "actual_outcome": "DRAW",
+          "result_date": "2026-12-22"
         },
         {
           "league": "P1",
@@ -3434,10 +3434,10 @@
           "market_probability": 0.7965361305979551,
           "def_value": 2.4,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "HOME",
+          "status": "WIN",
           "final_score": "3-1",
-          "result_date": "2026-12-22",
-          "status": "WIN"
+          "actual_outcome": "HOME",
+          "result_date": "2026-12-22"
         }
       ],
       "status": "LOSS",
@@ -3462,10 +3462,10 @@
           "market_probability": 0.5002433668597501,
           "def_value": 0.2,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "DRAW",
+          "status": "LOSS",
           "final_score": "1-1",
-          "result_date": "2026-12-23",
-          "status": "LOSS"
+          "actual_outcome": "DRAW",
+          "result_date": "2026-12-23"
         },
         {
           "league": "SC1",
@@ -3478,10 +3478,10 @@
           "market_probability": 0.5239703949145522,
           "def_value": 1.6,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "AWAY",
+          "status": "WIN",
           "final_score": "0-1",
-          "result_date": "2026-12-23",
-          "status": "WIN"
+          "actual_outcome": "AWAY",
+          "result_date": "2026-12-23"
         },
         {
           "league": "SC1",
@@ -3494,10 +3494,10 @@
           "market_probability": 0.5605786618444847,
           "def_value": 0.2,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "HOME",
+          "status": "WIN",
           "final_score": "1-0",
-          "result_date": "2026-12-23",
-          "status": "WIN"
+          "actual_outcome": "HOME",
+          "result_date": "2026-12-23"
         }
       ],
       "status": "LOSS",
@@ -3522,10 +3522,10 @@
           "market_probability": 0.5002433668597501,
           "def_value": 0.2,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "DRAW",
+          "status": "LOSS",
           "final_score": "1-1",
-          "result_date": "2026-12-23",
-          "status": "LOSS"
+          "actual_outcome": "DRAW",
+          "result_date": "2026-12-23"
         },
         {
           "league": "SC1",
@@ -3538,10 +3538,10 @@
           "market_probability": 0.5239703949145522,
           "def_value": 1.6,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "AWAY",
+          "status": "WIN",
           "final_score": "0-1",
-          "result_date": "2026-12-23",
-          "status": "WIN"
+          "actual_outcome": "AWAY",
+          "result_date": "2026-12-23"
         },
         {
           "league": "SC1",
@@ -3554,10 +3554,10 @@
           "market_probability": 0.5605786618444847,
           "def_value": 0.2,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "HOME",
+          "status": "WIN",
           "final_score": "1-0",
-          "result_date": "2026-12-23",
-          "status": "WIN"
+          "actual_outcome": "HOME",
+          "result_date": "2026-12-23"
         },
         {
           "league": "SC3",
@@ -3570,10 +3570,10 @@
           "market_probability": 0.5952541912552658,
           "def_value": 1.2,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "AWAY",
+          "status": "LOSS",
           "final_score": "0-4",
-          "result_date": "2026-12-23",
-          "status": "LOSS"
+          "actual_outcome": "AWAY",
+          "result_date": "2026-12-23"
         }
       ],
       "status": "LOSS",
@@ -3598,10 +3598,10 @@
           "market_probability": 0.5002433668597501,
           "def_value": 0.2,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "DRAW",
+          "status": "LOSS",
           "final_score": "1-1",
-          "result_date": "2026-12-23",
-          "status": "LOSS"
+          "actual_outcome": "DRAW",
+          "result_date": "2026-12-23"
         },
         {
           "league": "SC1",
@@ -3614,10 +3614,10 @@
           "market_probability": 0.5239703949145522,
           "def_value": 1.6,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "AWAY",
+          "status": "WIN",
           "final_score": "0-1",
-          "result_date": "2026-12-23",
-          "status": "WIN"
+          "actual_outcome": "AWAY",
+          "result_date": "2026-12-23"
         },
         {
           "league": "SC1",
@@ -3630,10 +3630,10 @@
           "market_probability": 0.5605786618444847,
           "def_value": 0.2,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "HOME",
+          "status": "WIN",
           "final_score": "1-0",
-          "result_date": "2026-12-23",
-          "status": "WIN"
+          "actual_outcome": "HOME",
+          "result_date": "2026-12-23"
         },
         {
           "league": "SC3",
@@ -3646,10 +3646,10 @@
           "market_probability": 0.5952541912552658,
           "def_value": 1.2,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "AWAY",
+          "status": "LOSS",
           "final_score": "0-4",
-          "result_date": "2026-12-23",
-          "status": "LOSS"
+          "actual_outcome": "AWAY",
+          "result_date": "2026-12-23"
         },
         {
           "league": "SC2",
@@ -3662,14 +3662,530 @@
           "market_probability": 0.8353027778853976,
           "def_value": 5.0,
           "def_status": "ADVANTAGE",
-          "actual_outcome": "DRAW",
+          "status": "LOSS",
           "final_score": "0-0",
-          "result_date": "2026-12-23",
-          "status": "LOSS"
+          "actual_outcome": "DRAW",
+          "result_date": "2026-12-23"
         }
       ],
       "status": "LOSS",
       "profit_1u": -1.0
+    },
+    {
+      "combined_odds": 12.699882,
+      "coupon_id": "BASE_DEF_V1_2026-12-26_TOP3_DEF",
+      "slate_date": "2026-12-26",
+      "strategy_id": "BASE_DEF_V1",
+      "variant": "TOP3_DEF",
+      "locked_utc": "2026-12-25T07:00:40.846272+00:00",
+      "legs": [
+        {
+          "league": "B1",
+          "match": "RAAL La Louviere - Beveren",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.37,
+          "edge": 0.6109434823398159,
+          "model_probability": 1.0,
+          "market_probability": 0.389056517660184,
+          "def_value": 1.0,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "E3",
+          "match": "Crawley Town - Gillingham",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.29,
+          "edge": 0.5970176197213255,
+          "model_probability": 1.0,
+          "market_probability": 0.4029823802786745,
+          "def_value": 3.2,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "SC0",
+          "match": "St Johnstone - Aberdeen",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.34,
+          "edge": 0.5935172259618967,
+          "model_probability": 0.99,
+          "market_probability": 0.3964827740381033,
+          "def_value": 0.4,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        }
+      ],
+      "status": "PENDING",
+      "profit_1u": null
+    },
+    {
+      "combined_odds": 28.447735680000005,
+      "coupon_id": "BASE_DEF_V1_2026-12-26_TOP4_DEF",
+      "slate_date": "2026-12-26",
+      "strategy_id": "BASE_DEF_V1",
+      "variant": "TOP4_DEF",
+      "locked_utc": "2026-12-25T07:00:40.852980+00:00",
+      "legs": [
+        {
+          "league": "B1",
+          "match": "RAAL La Louviere - Beveren",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.37,
+          "edge": 0.6109434823398159,
+          "model_probability": 1.0,
+          "market_probability": 0.389056517660184,
+          "def_value": 1.0,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "E3",
+          "match": "Crawley Town - Gillingham",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.29,
+          "edge": 0.5970176197213255,
+          "model_probability": 1.0,
+          "market_probability": 0.4029823802786745,
+          "def_value": 3.2,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "SC0",
+          "match": "St Johnstone - Aberdeen",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.34,
+          "edge": 0.5935172259618967,
+          "model_probability": 0.99,
+          "market_probability": 0.3964827740381033,
+          "def_value": 0.4,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "E1",
+          "match": "Bolton - Burnley",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.24,
+          "edge": 0.5833333333333334,
+          "model_probability": 1.0,
+          "market_probability": 0.4166666666666666,
+          "def_value": 1.8,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        }
+      ],
+      "status": "PENDING",
+      "profit_1u": null
+    },
+    {
+      "combined_odds": 67.70561091840001,
+      "coupon_id": "BASE_DEF_V1_2026-12-26_TOP5_DEF",
+      "slate_date": "2026-12-26",
+      "strategy_id": "BASE_DEF_V1",
+      "variant": "TOP5_DEF",
+      "locked_utc": "2026-12-25T07:00:40.858436+00:00",
+      "legs": [
+        {
+          "league": "B1",
+          "match": "RAAL La Louviere - Beveren",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.37,
+          "edge": 0.6109434823398159,
+          "model_probability": 1.0,
+          "market_probability": 0.389056517660184,
+          "def_value": 1.0,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "E3",
+          "match": "Crawley Town - Gillingham",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.29,
+          "edge": 0.5970176197213255,
+          "model_probability": 1.0,
+          "market_probability": 0.4029823802786745,
+          "def_value": 3.2,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "SC0",
+          "match": "St Johnstone - Aberdeen",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.34,
+          "edge": 0.5935172259618967,
+          "model_probability": 0.99,
+          "market_probability": 0.3964827740381033,
+          "def_value": 0.4,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "E1",
+          "match": "Bolton - Burnley",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.24,
+          "edge": 0.5833333333333334,
+          "model_probability": 1.0,
+          "market_probability": 0.4166666666666666,
+          "def_value": 1.8,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "E2",
+          "match": "Peterboro - Wycombe",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.38,
+          "edge": 0.5694650592946817,
+          "model_probability": 0.96,
+          "market_probability": 0.3905349407053183,
+          "def_value": 0.6,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        }
+      ],
+      "status": "PENDING",
+      "profit_1u": null
+    },
+    {
+      "combined_odds": 15.05889,
+      "coupon_id": "BASE_DEF_V1_2026-12-27_TOP3_DEF",
+      "slate_date": "2026-12-27",
+      "strategy_id": "BASE_DEF_V1",
+      "variant": "TOP3_DEF",
+      "locked_utc": "2026-12-25T07:00:40.863826+00:00",
+      "legs": [
+        {
+          "league": "I2",
+          "match": "Sudtirol - Carrarese",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.65,
+          "edge": 0.6144623838483623,
+          "model_probability": 0.96,
+          "market_probability": 0.3455376161516377,
+          "def_value": 0.8,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "B1",
+          "match": "Mechelen - Waregem",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.31,
+          "edge": 0.6008774325851903,
+          "model_probability": 1.0,
+          "market_probability": 0.3991225674148096,
+          "def_value": 0.6,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "I2",
+          "match": "Sampdoria - Verona",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.46,
+          "edge": 0.5980887676407323,
+          "model_probability": 0.97,
+          "market_probability": 0.3719112323592676,
+          "def_value": 0.4,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        }
+      ],
+      "status": "PENDING",
+      "profit_1u": null
+    },
+    {
+      "combined_odds": 32.677791299999996,
+      "coupon_id": "BASE_DEF_V1_2026-12-27_TOP4_DEF",
+      "slate_date": "2026-12-27",
+      "strategy_id": "BASE_DEF_V1",
+      "variant": "TOP4_DEF",
+      "locked_utc": "2026-12-25T07:00:40.868810+00:00",
+      "legs": [
+        {
+          "league": "I2",
+          "match": "Sudtirol - Carrarese",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.65,
+          "edge": 0.6144623838483623,
+          "model_probability": 0.96,
+          "market_probability": 0.3455376161516377,
+          "def_value": 0.8,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "B1",
+          "match": "Mechelen - Waregem",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.31,
+          "edge": 0.6008774325851903,
+          "model_probability": 1.0,
+          "market_probability": 0.3991225674148096,
+          "def_value": 0.6,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "I2",
+          "match": "Sampdoria - Verona",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.46,
+          "edge": 0.5980887676407323,
+          "model_probability": 0.97,
+          "market_probability": 0.3719112323592676,
+          "def_value": 0.4,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "I2",
+          "match": "Modena - Palermo",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.17,
+          "edge": 0.5771300729713341,
+          "model_probability": 1.0,
+          "market_probability": 0.4228699270286659,
+          "def_value": 1.2,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        }
+      ],
+      "status": "PENDING",
+      "profit_1u": null
+    },
+    {
+      "combined_odds": 70.58402920799999,
+      "coupon_id": "BASE_DEF_V1_2026-12-27_TOP5_DEF",
+      "slate_date": "2026-12-27",
+      "strategy_id": "BASE_DEF_V1",
+      "variant": "TOP5_DEF",
+      "locked_utc": "2026-12-25T07:00:40.874331+00:00",
+      "legs": [
+        {
+          "league": "I2",
+          "match": "Sudtirol - Carrarese",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.65,
+          "edge": 0.6144623838483623,
+          "model_probability": 0.96,
+          "market_probability": 0.3455376161516377,
+          "def_value": 0.8,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "B1",
+          "match": "Mechelen - Waregem",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.31,
+          "edge": 0.6008774325851903,
+          "model_probability": 1.0,
+          "market_probability": 0.3991225674148096,
+          "def_value": 0.6,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "I2",
+          "match": "Sampdoria - Verona",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.46,
+          "edge": 0.5980887676407323,
+          "model_probability": 0.97,
+          "market_probability": 0.3719112323592676,
+          "def_value": 0.4,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "I2",
+          "match": "Modena - Palermo",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.17,
+          "edge": 0.5771300729713341,
+          "model_probability": 1.0,
+          "market_probability": 0.4228699270286659,
+          "def_value": 1.2,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "I2",
+          "match": "Arezzo - Vicenza",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.16,
+          "edge": 0.5761546075257092,
+          "model_probability": 1.0,
+          "market_probability": 0.4238453924742907,
+          "def_value": 1.4,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        }
+      ],
+      "status": "PENDING",
+      "profit_1u": null
+    },
+    {
+      "combined_odds": 3.6467039999999997,
+      "coupon_id": "BASE_DEF_V1_2026-12-28_TOP3_DEF",
+      "slate_date": "2026-12-28",
+      "strategy_id": "BASE_DEF_V1",
+      "variant": "TOP3_DEF",
+      "locked_utc": "2026-12-25T07:00:40.880479+00:00",
+      "legs": [
+        {
+          "league": "P1",
+          "match": "Gil Vicente - Arouca",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.04,
+          "edge": 0.5457635654034999,
+          "model_probability": 1.0,
+          "market_probability": 0.4542364345965001,
+          "def_value": 0.6,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "P1",
+          "match": "Maritimo - Sp Braga",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.64,
+          "edge": 0.4357211149518276,
+          "model_probability": 1.0,
+          "market_probability": 0.5642788850481724,
+          "def_value": 0.2,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        },
+        {
+          "league": "P1",
+          "match": "Porto - Nacional",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.09,
+          "edge": 0.1440427746296376,
+          "model_probability": 1.0,
+          "market_probability": 0.8559572253703623,
+          "def_value": 1.0,
+          "def_status": "ADVANTAGE",
+          "status": "PENDING",
+          "final_score": null,
+          "actual_outcome": null,
+          "result_date": null
+        }
+      ],
+      "status": "PENDING",
+      "profit_1u": null
     }
   ],
   "conditional_wr": {
