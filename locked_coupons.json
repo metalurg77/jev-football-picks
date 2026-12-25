@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:01:54",
+  "generated_at": "2026-12-25T14:01:08",
   "summary": {
     "total": 1434,
     "win": 108,
@@ -10,6 +10,188 @@
     "TOP5": 457
   },
   "publications": [
+    {
+      "publication_id": "PUB_20261225_140101",
+      "published_at": "2026-12-25T14:01:01",
+      "source_generated_at": "2026-12-25T14:00:55",
+      "coupon_count": 29,
+      "items": [
+        {
+          "league": "B1",
+          "variant": "TOP3",
+          "lock_id": "20261225_080039_B1_TOP3_20d98a98",
+          "composition_fingerprint": "20d98a98d195daad3f0fa0b0"
+        },
+        {
+          "league": "B1",
+          "variant": "TOP4",
+          "lock_id": "20261225_080039_B1_TOP4_a2fa928c",
+          "composition_fingerprint": "a2fa928cb3a3b00368b8ee98"
+        },
+        {
+          "league": "B1",
+          "variant": "TOP5",
+          "lock_id": "20261225_080039_B1_TOP5_5c2a0c32",
+          "composition_fingerprint": "5c2a0c32348a1e19b756f7b1"
+        },
+        {
+          "league": "E0",
+          "variant": "TOP3",
+          "lock_id": "20261225_080039_E0_TOP3_0aa563a9",
+          "composition_fingerprint": "0aa563a989a006f0efab39e7"
+        },
+        {
+          "league": "E0",
+          "variant": "TOP4",
+          "lock_id": "20261225_080039_E0_TOP4_71dd259d",
+          "composition_fingerprint": "71dd259da98ce075c23ecf13"
+        },
+        {
+          "league": "E0",
+          "variant": "TOP5",
+          "lock_id": "20261225_080039_E0_TOP5_e817094b",
+          "composition_fingerprint": "e817094b3c9d5005686d6149"
+        },
+        {
+          "league": "E1",
+          "variant": "TOP3",
+          "lock_id": "20261225_080039_E1_TOP3_26e593de",
+          "composition_fingerprint": "26e593de00ab36f1e2094e27"
+        },
+        {
+          "league": "E1",
+          "variant": "TOP4",
+          "lock_id": "20261225_080039_E1_TOP4_28b55e14",
+          "composition_fingerprint": "28b55e14e22cd0213017c8d5"
+        },
+        {
+          "league": "E1",
+          "variant": "TOP5",
+          "lock_id": "20261225_080039_E1_TOP5_bf2932f1",
+          "composition_fingerprint": "bf2932f14b17368b20db1fcc"
+        },
+        {
+          "league": "E2",
+          "variant": "TOP3",
+          "lock_id": "20261225_080039_E2_TOP3_8cf3589a",
+          "composition_fingerprint": "8cf3589aac682f1e84b2c17e"
+        },
+        {
+          "league": "E2",
+          "variant": "TOP4",
+          "lock_id": "20261225_080039_E2_TOP4_bb251f44",
+          "composition_fingerprint": "bb251f44794ee858c671dd0f"
+        },
+        {
+          "league": "E2",
+          "variant": "TOP5",
+          "lock_id": "20261225_080039_E2_TOP5_d3d796e8",
+          "composition_fingerprint": "d3d796e85e2778e3ce86b500"
+        },
+        {
+          "league": "E3",
+          "variant": "TOP3",
+          "lock_id": "20261225_080039_E3_TOP3_56523a50",
+          "composition_fingerprint": "56523a50d3760dc7ccc8e63d"
+        },
+        {
+          "league": "E3",
+          "variant": "TOP4",
+          "lock_id": "20261225_080039_E3_TOP4_71f01547",
+          "composition_fingerprint": "71f01547a68dc2f57fdcdb63"
+        },
+        {
+          "league": "E3",
+          "variant": "TOP5",
+          "lock_id": "20261225_080039_E3_TOP5_c9c8a016",
+          "composition_fingerprint": "c9c8a0162c1dfbf6a9e54e27"
+        },
+        {
+          "league": "EC",
+          "variant": "TOP3",
+          "lock_id": "20261225_080039_EC_TOP3_939ba822",
+          "composition_fingerprint": "939ba82214bcfe5fc713c466"
+        },
+        {
+          "league": "EC",
+          "variant": "TOP4",
+          "lock_id": "20261225_080039_EC_TOP4_8c487191",
+          "composition_fingerprint": "8c487191b0da19fd1c03d15e"
+        },
+        {
+          "league": "EC",
+          "variant": "TOP5",
+          "lock_id": "20261225_080039_EC_TOP5_4f3be102",
+          "composition_fingerprint": "4f3be102bf974c527d910ab7"
+        },
+        {
+          "league": "I2",
+          "variant": "TOP3",
+          "lock_id": "20261225_080039_I2_TOP3_1cebfe57",
+          "composition_fingerprint": "1cebfe57f309b4e25891a203"
+        },
+        {
+          "league": "I2",
+          "variant": "TOP4",
+          "lock_id": "20261225_080039_I2_TOP4_951b3353",
+          "composition_fingerprint": "951b335311dcdf62660d2c4f"
+        },
+        {
+          "league": "I2",
+          "variant": "TOP5",
+          "lock_id": "20261225_080039_I2_TOP5_81f547a7",
+          "composition_fingerprint": "81f547a7d0e152ebf5c37256"
+        },
+        {
+          "league": "P1",
+          "variant": "TOP3",
+          "lock_id": "20261225_080039_P1_TOP3_8035f34b",
+          "composition_fingerprint": "8035f34b2862ebef6be7e581"
+        },
+        {
+          "league": "P1",
+          "variant": "TOP4",
+          "lock_id": "20261225_080039_P1_TOP4_7ecb5c33",
+          "composition_fingerprint": "7ecb5c33cd9e08c8917a742f"
+        },
+        {
+          "league": "SC0",
+          "variant": "TOP3",
+          "lock_id": "20261225_080039_SC0_TOP3_faed93b3",
+          "composition_fingerprint": "faed93b34278927560d4b032"
+        },
+        {
+          "league": "SC0",
+          "variant": "TOP4",
+          "lock_id": "20261225_080039_SC0_TOP4_a36bc800",
+          "composition_fingerprint": "a36bc8003628c3bb1faf1fea"
+        },
+        {
+          "league": "SC0",
+          "variant": "TOP5",
+          "lock_id": "20261225_080039_SC0_TOP5_433ad5cd",
+          "composition_fingerprint": "433ad5cd450210cbc1af16a8"
+        },
+        {
+          "league": "SC1",
+          "variant": "TOP3",
+          "lock_id": "20261225_080039_SC1_TOP3_086c5103",
+          "composition_fingerprint": "086c510383d9d73b7769bc66"
+        },
+        {
+          "league": "SC2",
+          "variant": "TOP3",
+          "lock_id": "20261225_080039_SC2_TOP3_391ee5b3",
+          "composition_fingerprint": "391ee5b31b29f536aaa54253"
+        },
+        {
+          "league": "SC3",
+          "variant": "TOP3",
+          "lock_id": "20261225_080039_SC3_TOP3_c8b929a2",
+          "composition_fingerprint": "c8b929a2460aadb7c2c82ada"
+        }
+      ]
+    },
     {
       "publication_id": "PUB_20261225_080146",
       "published_at": "2026-12-25T08:01:46",
@@ -13118,10 +13300,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_B1_TOP4_a2fa928c",
@@ -13194,10 +13381,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_B1_TOP5_5c2a0c32",
@@ -13283,10 +13475,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_E0_TOP3_0aa563a9",
@@ -13346,10 +13543,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_E0_TOP4_71dd259d",
@@ -13422,10 +13624,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_E0_TOP5_e817094b",
@@ -13511,10 +13718,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_E1_TOP3_26e593de",
@@ -13574,10 +13786,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_E1_TOP4_28b55e14",
@@ -13650,10 +13867,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_E1_TOP5_bf2932f1",
@@ -13739,10 +13961,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_E2_TOP3_8cf3589a",
@@ -13802,10 +14029,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_E2_TOP4_bb251f44",
@@ -13878,10 +14110,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_E2_TOP5_d3d796e8",
@@ -13967,10 +14204,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_E3_TOP3_56523a50",
@@ -14030,10 +14272,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_E3_TOP4_71f01547",
@@ -14106,10 +14353,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_E3_TOP5_c9c8a016",
@@ -14195,10 +14447,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_EC_TOP3_939ba822",
@@ -14258,10 +14515,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_EC_TOP4_8c487191",
@@ -14334,10 +14596,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_EC_TOP5_4f3be102",
@@ -14423,10 +14690,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_I2_TOP3_1cebfe57",
@@ -14486,10 +14758,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_I2_TOP4_951b3353",
@@ -14562,10 +14839,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_I2_TOP5_81f547a7",
@@ -14651,10 +14933,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_P1_TOP3_8035f34b",
@@ -14714,10 +15001,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_P1_TOP4_7ecb5c33",
@@ -14790,10 +15082,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_SC0_TOP3_faed93b3",
@@ -14853,10 +15150,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_SC0_TOP4_a36bc800",
@@ -14929,10 +15231,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_SC0_TOP5_433ad5cd",
@@ -15018,10 +15325,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_SC1_TOP3_086c5103",
@@ -15081,10 +15393,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_SC2_TOP3_391ee5b3",
@@ -15144,10 +15461,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261225_080039_SC3_TOP3_c8b929a2",
@@ -15207,10 +15529,15 @@
           "publication_id": "PUB_20261225_080146",
           "published_at": "2026-12-25T08:01:46",
           "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
         }
       ],
       "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-25T08:01:46"
+      "last_published_at": "2026-12-25T14:01:01"
     },
     {
       "lock_id": "20261220_080034_D1_TOP3_9633b8b5",
