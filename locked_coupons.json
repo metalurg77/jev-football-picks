@@ -1,15 +1,71 @@
 {
-  "generated_at": "2026-12-26T14:01:38",
+  "generated_at": "2026-12-27T08:01:22",
   "summary": {
-    "total": 1446,
+    "total": 1452,
     "win": 108,
     "loss": 1292,
-    "unsettled": 46,
-    "TOP3": 492,
-    "TOP4": 493,
-    "TOP5": 461
+    "unsettled": 52,
+    "TOP3": 495,
+    "TOP4": 495,
+    "TOP5": 462
   },
   "publications": [
+    {
+      "publication_id": "PUB_20261227_080113",
+      "published_at": "2026-12-27T08:01:13",
+      "source_generated_at": "2026-12-27T08:01:07",
+      "coupon_count": 8,
+      "items": [
+        {
+          "league": "B1",
+          "variant": "TOP3",
+          "lock_id": "20261227_080020_B1_TOP3_38e12e6b",
+          "composition_fingerprint": "38e12e6b21b24251af7a16f6"
+        },
+        {
+          "league": "B1",
+          "variant": "TOP4",
+          "lock_id": "20261227_080020_B1_TOP4_40bc655b",
+          "composition_fingerprint": "40bc655b11618f75722255d8"
+        },
+        {
+          "league": "E0",
+          "variant": "TOP3",
+          "lock_id": "20261227_080020_E0_TOP3_297a0e98",
+          "composition_fingerprint": "297a0e98e4ea221059c3c59b"
+        },
+        {
+          "league": "I2",
+          "variant": "TOP3",
+          "lock_id": "20261227_080020_I2_TOP3_c4c94620",
+          "composition_fingerprint": "c4c94620acf05c73ed4d01a1"
+        },
+        {
+          "league": "I2",
+          "variant": "TOP4",
+          "lock_id": "20261227_080020_I2_TOP4_9b81e3f7",
+          "composition_fingerprint": "9b81e3f752a8283af5c31aa0"
+        },
+        {
+          "league": "I2",
+          "variant": "TOP5",
+          "lock_id": "20261227_080020_I2_TOP5_f65baa7b",
+          "composition_fingerprint": "f65baa7bdbc2b274d57d089f"
+        },
+        {
+          "league": "P1",
+          "variant": "TOP3",
+          "lock_id": "20261225_080039_P1_TOP3_8035f34b",
+          "composition_fingerprint": "8035f34b2862ebef6be7e581"
+        },
+        {
+          "league": "P1",
+          "variant": "TOP4",
+          "lock_id": "20261225_080039_P1_TOP4_7ecb5c33",
+          "composition_fingerprint": "7ecb5c33cd9e08c8917a742f"
+        }
+      ]
+    },
     {
       "publication_id": "PUB_20261226_140130",
       "published_at": "2026-12-26T14:01:30",
@@ -13607,6 +13663,615 @@
   ],
   "coupons": [
     {
+      "lock_id": "20261225_080039_P1_TOP3_8035f34b",
+      "locked_at": "2026-12-25 08:00:55",
+      "source_run": "20261225_080039",
+      "league": "P1",
+      "variant": "TOP3",
+      "combined_odds": 6.590831999999999,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Gil Vicente - Arouca",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.04,
+          "model_probability": 1.0,
+          "edge": 0.5457635654034999,
+          "margin": 1.0,
+          "defensive_advantage_value": 0.6,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 2,
+          "match": "Santa Clara - Estrela",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.97,
+          "model_probability": 0.99,
+          "edge": 0.5192557568149898,
+          "margin": 0.98,
+          "defensive_advantage_value": 1.8,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 3,
+          "match": "Maritimo - Sp Braga",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.64,
+          "model_probability": 1.0,
+          "edge": 0.4357211149518276,
+          "margin": 1.0,
+          "defensive_advantage_value": 0.2,
+          "defensive_advantage_status": "ADVANTAGE"
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261225_080146",
+          "published_at": "2026-12-25T08:01:46",
+          "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
+        },
+        {
+          "publication_id": "PUB_20261226_080057",
+          "published_at": "2026-12-26T08:00:57",
+          "source_generated_at": "2026-12-26T08:00:52"
+        },
+        {
+          "publication_id": "PUB_20261226_140130",
+          "published_at": "2026-12-26T14:01:30",
+          "source_generated_at": "2026-12-26T14:01:25"
+        },
+        {
+          "publication_id": "PUB_20261227_080113",
+          "published_at": "2026-12-27T08:01:13",
+          "source_generated_at": "2026-12-27T08:01:07"
+        }
+      ],
+      "first_published_at": "2026-12-25T08:01:46",
+      "last_published_at": "2026-12-27T08:01:13"
+    },
+    {
+      "lock_id": "20261225_080039_P1_TOP4_7ecb5c33",
+      "locked_at": "2026-12-25 08:00:55",
+      "source_run": "20261225_080039",
+      "league": "P1",
+      "variant": "TOP4",
+      "combined_odds": 8.69989824,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Gil Vicente - Arouca",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.04,
+          "model_probability": 1.0,
+          "edge": 0.5457635654034999,
+          "margin": 1.0,
+          "defensive_advantage_value": 0.6,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 2,
+          "match": "Santa Clara - Estrela",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.97,
+          "model_probability": 0.99,
+          "edge": 0.5192557568149898,
+          "margin": 0.98,
+          "defensive_advantage_value": 1.8,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 3,
+          "match": "Maritimo - Sp Braga",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.64,
+          "model_probability": 1.0,
+          "edge": 0.4357211149518276,
+          "margin": 1.0,
+          "defensive_advantage_value": 0.2,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 4,
+          "match": "Porto - Nacional",
+          "match_date": "2026-12-28",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.32,
+          "model_probability": 1.0,
+          "edge": 0.2953020134228188,
+          "margin": 1.0,
+          "defensive_advantage_value": null,
+          "defensive_advantage_status": "NOT_APPLICABLE"
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261225_080146",
+          "published_at": "2026-12-25T08:01:46",
+          "source_generated_at": "2026-12-25T08:01:40"
+        },
+        {
+          "publication_id": "PUB_20261225_140101",
+          "published_at": "2026-12-25T14:01:01",
+          "source_generated_at": "2026-12-25T14:00:55"
+        },
+        {
+          "publication_id": "PUB_20261226_080057",
+          "published_at": "2026-12-26T08:00:57",
+          "source_generated_at": "2026-12-26T08:00:52"
+        },
+        {
+          "publication_id": "PUB_20261226_140130",
+          "published_at": "2026-12-26T14:01:30",
+          "source_generated_at": "2026-12-26T14:01:25"
+        },
+        {
+          "publication_id": "PUB_20261227_080113",
+          "published_at": "2026-12-27T08:01:13",
+          "source_generated_at": "2026-12-27T08:01:07"
+        }
+      ],
+      "first_published_at": "2026-12-25T08:01:46",
+      "last_published_at": "2026-12-27T08:01:13"
+    },
+    {
+      "lock_id": "20261227_080020_B1_TOP3_38e12e6b",
+      "locked_at": "2026-12-27 08:00:28",
+      "source_run": "20261227_080020",
+      "league": "B1",
+      "variant": "TOP3",
+      "combined_odds": 7.063056,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Mechelen - Waregem",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.31,
+          "model_probability": 1.0,
+          "edge": 0.6008774325851903,
+          "margin": 1.0,
+          "defensive_advantage_value": 0.6,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 2,
+          "match": "Anderlecht - St Truiden",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.82,
+          "model_probability": 1.0,
+          "edge": 0.49273531269741,
+          "margin": 1.0,
+          "defensive_advantage_value": -0.2,
+          "defensive_advantage_status": "NO_ADVANTAGE"
+        },
+        {
+          "leg_no": 3,
+          "match": "Gent - Antwerp",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.68,
+          "model_probability": 0.98,
+          "edge": 0.430234294491649,
+          "margin": 0.96,
+          "defensive_advantage_value": -2.0,
+          "defensive_advantage_status": "NO_ADVANTAGE"
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261227_080113",
+          "published_at": "2026-12-27T08:01:13",
+          "source_generated_at": "2026-12-27T08:01:07"
+        }
+      ],
+      "first_published_at": "2026-12-27T08:01:13",
+      "last_published_at": "2026-12-27T08:01:13"
+    },
+    {
+      "lock_id": "20261227_080020_B1_TOP4_40bc655b",
+      "locked_at": "2026-12-27 08:00:28",
+      "source_run": "20261227_080020",
+      "league": "B1",
+      "variant": "TOP4",
+      "combined_odds": 9.5351256,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Mechelen - Waregem",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.31,
+          "model_probability": 1.0,
+          "edge": 0.6008774325851903,
+          "margin": 1.0,
+          "defensive_advantage_value": 0.6,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 2,
+          "match": "Anderlecht - St Truiden",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.82,
+          "model_probability": 1.0,
+          "edge": 0.49273531269741,
+          "margin": 1.0,
+          "defensive_advantage_value": -0.2,
+          "defensive_advantage_status": "NO_ADVANTAGE"
+        },
+        {
+          "leg_no": 3,
+          "match": "Gent - Antwerp",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.68,
+          "model_probability": 0.98,
+          "edge": 0.430234294491649,
+          "margin": 0.96,
+          "defensive_advantage_value": -2.0,
+          "defensive_advantage_status": "NO_ADVANTAGE"
+        },
+        {
+          "leg_no": 4,
+          "match": "Genk - Lommel SK",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.35,
+          "model_probability": 1.0,
+          "edge": 0.3160686635646257,
+          "margin": 1.0,
+          "defensive_advantage_value": -0.2,
+          "defensive_advantage_status": "NO_ADVANTAGE"
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261227_080113",
+          "published_at": "2026-12-27T08:01:13",
+          "source_generated_at": "2026-12-27T08:01:07"
+        }
+      ],
+      "first_published_at": "2026-12-27T08:01:13",
+      "last_published_at": "2026-12-27T08:01:13"
+    },
+    {
+      "lock_id": "20261227_080020_E0_TOP3_297a0e98",
+      "locked_at": "2026-12-27 08:00:28",
+      "source_run": "20261227_080020",
+      "league": "E0",
+      "variant": "TOP3",
+      "combined_odds": 5.053,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Coventry - Chelsea",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.63,
+          "model_probability": 1.0,
+          "edge": 0.4234805556123806,
+          "margin": 1.0,
+          "defensive_advantage_value": 2.8,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 2,
+          "match": "Man United - Nott'm Forest",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.0,
+          "model_probability": 0.88,
+          "edge": 0.4116585336466052,
+          "margin": 0.8,
+          "defensive_advantage_value": -1.8,
+          "defensive_advantage_status": "NO_ADVANTAGE"
+        },
+        {
+          "leg_no": 3,
+          "match": "Crystal Palace - Arsenal",
+          "match_date": "2026-12-27",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.55,
+          "model_probability": 1.0,
+          "edge": 0.3984575835475579,
+          "margin": 1.0,
+          "defensive_advantage_value": null,
+          "defensive_advantage_status": "NOT_APPLICABLE"
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261227_080113",
+          "published_at": "2026-12-27T08:01:13",
+          "source_generated_at": "2026-12-27T08:01:07"
+        }
+      ],
+      "first_published_at": "2026-12-27T08:01:13",
+      "last_published_at": "2026-12-27T08:01:13"
+    },
+    {
+      "lock_id": "20261227_080020_I2_TOP3_c4c94620",
+      "locked_at": "2026-12-27 08:00:28",
+      "source_run": "20261227_080020",
+      "league": "I2",
+      "variant": "TOP3",
+      "combined_odds": 14.081040000000002,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Sudtirol - Carrarese",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.65,
+          "model_probability": 0.97,
+          "edge": 0.6244623838483623,
+          "margin": 0.95,
+          "defensive_advantage_value": 0.8,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 2,
+          "match": "Sampdoria - Verona",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.46,
+          "model_probability": 0.96,
+          "edge": 0.5880887676407323,
+          "margin": 0.94,
+          "defensive_advantage_value": 0.4,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 3,
+          "match": "Arezzo - Vicenza",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.16,
+          "model_probability": 1.0,
+          "edge": 0.5761546075257092,
+          "margin": 1.0,
+          "defensive_advantage_value": 1.4,
+          "defensive_advantage_status": "ADVANTAGE"
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261227_080113",
+          "published_at": "2026-12-27T08:01:13",
+          "source_generated_at": "2026-12-27T08:01:07"
+        }
+      ],
+      "first_published_at": "2026-12-27T08:01:13",
+      "last_published_at": "2026-12-27T08:01:13"
+    },
+    {
+      "lock_id": "20261227_080020_I2_TOP4_9b81e3f7",
+      "locked_at": "2026-12-27 08:00:28",
+      "source_run": "20261227_080020",
+      "league": "I2",
+      "variant": "TOP4",
+      "combined_odds": 30.5558568,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Sudtirol - Carrarese",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.65,
+          "model_probability": 0.97,
+          "edge": 0.6244623838483623,
+          "margin": 0.95,
+          "defensive_advantage_value": 0.8,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 2,
+          "match": "Sampdoria - Verona",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.46,
+          "model_probability": 0.96,
+          "edge": 0.5880887676407323,
+          "margin": 0.94,
+          "defensive_advantage_value": 0.4,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 3,
+          "match": "Arezzo - Vicenza",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.16,
+          "model_probability": 1.0,
+          "edge": 0.5761546075257092,
+          "margin": 1.0,
+          "defensive_advantage_value": 1.4,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 4,
+          "match": "Modena - Palermo",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.17,
+          "model_probability": 0.99,
+          "edge": 0.5671300729713341,
+          "margin": 0.98,
+          "defensive_advantage_value": 1.2,
+          "defensive_advantage_status": "ADVANTAGE"
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261227_080113",
+          "published_at": "2026-12-27T08:01:13",
+          "source_generated_at": "2026-12-27T08:01:07"
+        }
+      ],
+      "first_published_at": "2026-12-27T08:01:13",
+      "last_published_at": "2026-12-27T08:01:13"
+    },
+    {
+      "lock_id": "20261227_080020_I2_TOP5_f65baa7b",
+      "locked_at": "2026-12-27 08:00:28",
+      "source_run": "20261227_080020",
+      "league": "I2",
+      "variant": "TOP5",
+      "combined_odds": 64.16729928000001,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 5,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Sudtirol - Carrarese",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.65,
+          "model_probability": 0.97,
+          "edge": 0.6244623838483623,
+          "margin": 0.95,
+          "defensive_advantage_value": 0.8,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 2,
+          "match": "Sampdoria - Verona",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.46,
+          "model_probability": 0.96,
+          "edge": 0.5880887676407323,
+          "margin": 0.94,
+          "defensive_advantage_value": 0.4,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 3,
+          "match": "Arezzo - Vicenza",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.16,
+          "model_probability": 1.0,
+          "edge": 0.5761546075257092,
+          "margin": 1.0,
+          "defensive_advantage_value": 1.4,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 4,
+          "match": "Modena - Palermo",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.17,
+          "model_probability": 0.99,
+          "edge": 0.5671300729713341,
+          "margin": 0.98,
+          "defensive_advantage_value": 1.2,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 5,
+          "match": "Cesena - Pisa",
+          "match_date": "2026-12-27",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.1,
+          "model_probability": 1.0,
+          "edge": 0.5643945668378334,
+          "margin": 1.0,
+          "defensive_advantage_value": 1.2,
+          "defensive_advantage_status": "ADVANTAGE"
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261227_080113",
+          "published_at": "2026-12-27T08:01:13",
+          "source_generated_at": "2026-12-27T08:01:07"
+        }
+      ],
+      "first_published_at": "2026-12-27T08:01:13",
+      "last_published_at": "2026-12-27T08:01:13"
+    },
+    {
       "lock_id": "20261225_080039_B1_TOP3_20d98a98",
       "locked_at": "2026-12-25 08:00:55",
       "source_run": "20261225_080039",
@@ -14476,175 +15141,6 @@
           "margin": 1.0,
           "defensive_advantage_value": 1.2,
           "defensive_advantage_status": "ADVANTAGE"
-        }
-      ],
-      "publications": [
-        {
-          "publication_id": "PUB_20261225_080146",
-          "published_at": "2026-12-25T08:01:46",
-          "source_generated_at": "2026-12-25T08:01:40"
-        },
-        {
-          "publication_id": "PUB_20261225_140101",
-          "published_at": "2026-12-25T14:01:01",
-          "source_generated_at": "2026-12-25T14:00:55"
-        },
-        {
-          "publication_id": "PUB_20261226_080057",
-          "published_at": "2026-12-26T08:00:57",
-          "source_generated_at": "2026-12-26T08:00:52"
-        },
-        {
-          "publication_id": "PUB_20261226_140130",
-          "published_at": "2026-12-26T14:01:30",
-          "source_generated_at": "2026-12-26T14:01:25"
-        }
-      ],
-      "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-26T14:01:30"
-    },
-    {
-      "lock_id": "20261225_080039_P1_TOP3_8035f34b",
-      "locked_at": "2026-12-25 08:00:55",
-      "source_run": "20261225_080039",
-      "league": "P1",
-      "variant": "TOP3",
-      "combined_odds": 6.590831999999999,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
-      "legs_count": 3,
-      "legs": [
-        {
-          "leg_no": 1,
-          "match": "Gil Vicente - Arouca",
-          "match_date": "2026-12-28",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 2.04,
-          "model_probability": 1.0,
-          "edge": 0.5457635654034999,
-          "margin": 1.0,
-          "defensive_advantage_value": 0.6,
-          "defensive_advantage_status": "ADVANTAGE"
-        },
-        {
-          "leg_no": 2,
-          "match": "Santa Clara - Estrela",
-          "match_date": "2026-12-27",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 1.97,
-          "model_probability": 0.99,
-          "edge": 0.5192557568149898,
-          "margin": 0.98,
-          "defensive_advantage_value": 1.8,
-          "defensive_advantage_status": "ADVANTAGE"
-        },
-        {
-          "leg_no": 3,
-          "match": "Maritimo - Sp Braga",
-          "match_date": "2026-12-28",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 1.64,
-          "model_probability": 1.0,
-          "edge": 0.4357211149518276,
-          "margin": 1.0,
-          "defensive_advantage_value": 0.2,
-          "defensive_advantage_status": "ADVANTAGE"
-        }
-      ],
-      "publications": [
-        {
-          "publication_id": "PUB_20261225_080146",
-          "published_at": "2026-12-25T08:01:46",
-          "source_generated_at": "2026-12-25T08:01:40"
-        },
-        {
-          "publication_id": "PUB_20261225_140101",
-          "published_at": "2026-12-25T14:01:01",
-          "source_generated_at": "2026-12-25T14:00:55"
-        },
-        {
-          "publication_id": "PUB_20261226_080057",
-          "published_at": "2026-12-26T08:00:57",
-          "source_generated_at": "2026-12-26T08:00:52"
-        },
-        {
-          "publication_id": "PUB_20261226_140130",
-          "published_at": "2026-12-26T14:01:30",
-          "source_generated_at": "2026-12-26T14:01:25"
-        }
-      ],
-      "first_published_at": "2026-12-25T08:01:46",
-      "last_published_at": "2026-12-26T14:01:30"
-    },
-    {
-      "lock_id": "20261225_080039_P1_TOP4_7ecb5c33",
-      "locked_at": "2026-12-25 08:00:55",
-      "source_run": "20261225_080039",
-      "league": "P1",
-      "variant": "TOP4",
-      "combined_odds": 8.69989824,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
-      "legs_count": 4,
-      "legs": [
-        {
-          "leg_no": 1,
-          "match": "Gil Vicente - Arouca",
-          "match_date": "2026-12-28",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 2.04,
-          "model_probability": 1.0,
-          "edge": 0.5457635654034999,
-          "margin": 1.0,
-          "defensive_advantage_value": 0.6,
-          "defensive_advantage_status": "ADVANTAGE"
-        },
-        {
-          "leg_no": 2,
-          "match": "Santa Clara - Estrela",
-          "match_date": "2026-12-27",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 1.97,
-          "model_probability": 0.99,
-          "edge": 0.5192557568149898,
-          "margin": 0.98,
-          "defensive_advantage_value": 1.8,
-          "defensive_advantage_status": "ADVANTAGE"
-        },
-        {
-          "leg_no": 3,
-          "match": "Maritimo - Sp Braga",
-          "match_date": "2026-12-28",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 1.64,
-          "model_probability": 1.0,
-          "edge": 0.4357211149518276,
-          "margin": 1.0,
-          "defensive_advantage_value": 0.2,
-          "defensive_advantage_status": "ADVANTAGE"
-        },
-        {
-          "leg_no": 4,
-          "match": "Porto - Nacional",
-          "match_date": "2026-12-28",
-          "market": "TOTAL_25",
-          "choice": "OVER_2_5",
-          "odds": 1.32,
-          "model_probability": 1.0,
-          "edge": 0.2953020134228188,
-          "margin": 1.0,
-          "defensive_advantage_value": null,
-          "defensive_advantage_status": "NOT_APPLICABLE"
         }
       ],
       "publications": [
