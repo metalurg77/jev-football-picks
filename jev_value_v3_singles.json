@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "JEV VALUE AUTO V1 / Football-Data",
-  "generated_at": "2026-12-27T08:01:42+01:00",
+  "generated_at": "2026-12-27T14:01:35+01:00",
   "legs": [
     {
       "key": "2026-10-14|norwich - southampton|1x2|home",
@@ -6844,6 +6844,28 @@
       "market": "1X2",
       "league": "B1",
       "result": "LOSS"
+    },
+    {
+      "key": "2026-12-26|eastleigh - worthing|1x2|away",
+      "date": "2026-12-26",
+      "profit": -1.0,
+      "odds": 2.11,
+      "match": "Eastleigh - Worthing",
+      "choice": "AWAY",
+      "market": "1X2",
+      "league": "EC",
+      "result": "LOSS"
+    },
+    {
+      "key": "2026-12-26|kidderminster - forest green|1x2|away",
+      "date": "2026-12-26",
+      "profit": 1.08,
+      "odds": 2.08,
+      "match": "Kidderminster - Forest Green",
+      "choice": "AWAY",
+      "market": "1X2",
+      "league": "EC",
+      "result": "WIN"
     }
   ]
 }
