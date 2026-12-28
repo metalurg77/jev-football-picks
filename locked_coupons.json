@@ -1,15 +1,47 @@
 {
-  "generated_at": "2026-12-27T14:01:14",
+  "generated_at": "2026-12-28T08:01:25",
   "summary": {
-    "total": 1456,
+    "total": 1457,
     "win": 108,
     "loss": 1295,
-    "unsettled": 53,
-    "TOP3": 497,
+    "unsettled": 54,
+    "TOP3": 498,
     "TOP4": 496,
     "TOP5": 463
   },
   "publications": [
+    {
+      "publication_id": "PUB_20261228_080115",
+      "published_at": "2026-12-28T08:01:15",
+      "source_generated_at": "2026-12-28T08:01:08",
+      "coupon_count": 4,
+      "items": [
+        {
+          "league": "EC",
+          "variant": "TOP3",
+          "lock_id": "20261227_140016_EC_TOP3_51bee27e",
+          "composition_fingerprint": "51bee27eebb36d40c77622e1"
+        },
+        {
+          "league": "EC",
+          "variant": "TOP4",
+          "lock_id": "20261227_140016_EC_TOP4_e84a95af",
+          "composition_fingerprint": "e84a95af46dbc925ccbc3f89"
+        },
+        {
+          "league": "EC",
+          "variant": "TOP5",
+          "lock_id": "20261227_140016_EC_TOP5_5e9d9c0c",
+          "composition_fingerprint": "5e9d9c0cda527f5b57a161e8"
+        },
+        {
+          "league": "P1",
+          "variant": "TOP3",
+          "lock_id": "20261228_080019_P1_TOP3_cc9d197a",
+          "composition_fingerprint": "cc9d197ac12139c4d9f2a0f1"
+        }
+      ]
+    },
     {
       "publication_id": "PUB_20261227_140107",
       "published_at": "2026-12-27T14:01:07",
@@ -13707,6 +13739,312 @@
   ],
   "coupons": [
     {
+      "lock_id": "20261227_140016_EC_TOP3_51bee27e",
+      "locked_at": "2026-12-27 14:00:23",
+      "source_run": "20261227_140016",
+      "league": "EC",
+      "variant": "TOP3",
+      "combined_odds": 10.06962,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Altrincham - Barrow",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.42,
+          "model_probability": 1.0,
+          "edge": 0.6251356725450867,
+          "margin": 1.0,
+          "defensive_advantage_value": 0.0,
+          "defensive_advantage_status": "NO_ADVANTAGE"
+        },
+        {
+          "leg_no": 2,
+          "match": "Woking - Yeovil",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.19,
+          "model_probability": 0.99,
+          "edge": 0.5753711062034719,
+          "margin": 0.98,
+          "defensive_advantage_value": 0.8,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 3,
+          "match": "Boston Utd - Harrogate",
+          "match_date": "2026-12-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.9,
+          "model_probability": 1.0,
+          "edge": 0.5234243128762062,
+          "margin": 1.0,
+          "defensive_advantage_value": 1.2,
+          "defensive_advantage_status": "ADVANTAGE"
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261227_140107",
+          "published_at": "2026-12-27T14:01:07",
+          "source_generated_at": "2026-12-27T14:01:02"
+        },
+        {
+          "publication_id": "PUB_20261228_080115",
+          "published_at": "2026-12-28T08:01:15",
+          "source_generated_at": "2026-12-28T08:01:08"
+        }
+      ],
+      "first_published_at": "2026-12-27T14:01:07",
+      "last_published_at": "2026-12-28T08:01:15"
+    },
+    {
+      "lock_id": "20261227_140016_EC_TOP4_e84a95af",
+      "locked_at": "2026-12-27 14:00:23",
+      "source_run": "20261227_140016",
+      "league": "EC",
+      "variant": "TOP4",
+      "combined_odds": 18.4274046,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 4,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Altrincham - Barrow",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.42,
+          "model_probability": 1.0,
+          "edge": 0.6251356725450867,
+          "margin": 1.0,
+          "defensive_advantage_value": 0.0,
+          "defensive_advantage_status": "NO_ADVANTAGE"
+        },
+        {
+          "leg_no": 2,
+          "match": "Woking - Yeovil",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.19,
+          "model_probability": 0.99,
+          "edge": 0.5753711062034719,
+          "margin": 0.98,
+          "defensive_advantage_value": 0.8,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 3,
+          "match": "Boston Utd - Harrogate",
+          "match_date": "2026-12-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.9,
+          "model_probability": 1.0,
+          "edge": 0.5234243128762062,
+          "margin": 1.0,
+          "defensive_advantage_value": 1.2,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 4,
+          "match": "Sutton - Southend",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.83,
+          "model_probability": 1.0,
+          "edge": 0.5037895998869801,
+          "margin": 1.0,
+          "defensive_advantage_value": 2.4,
+          "defensive_advantage_status": "ADVANTAGE"
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261227_140107",
+          "published_at": "2026-12-27T14:01:07",
+          "source_generated_at": "2026-12-27T14:01:02"
+        },
+        {
+          "publication_id": "PUB_20261228_080115",
+          "published_at": "2026-12-28T08:01:15",
+          "source_generated_at": "2026-12-28T08:01:08"
+        }
+      ],
+      "first_published_at": "2026-12-27T14:01:07",
+      "last_published_at": "2026-12-28T08:01:15"
+    },
+    {
+      "lock_id": "20261227_140016_EC_TOP5_5e9d9c0c",
+      "locked_at": "2026-12-27 14:00:23",
+      "source_run": "20261227_140016",
+      "league": "EC",
+      "variant": "TOP5",
+      "combined_odds": 30.40521759,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 5,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Altrincham - Barrow",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 2.42,
+          "model_probability": 1.0,
+          "edge": 0.6251356725450867,
+          "margin": 1.0,
+          "defensive_advantage_value": 0.0,
+          "defensive_advantage_status": "NO_ADVANTAGE"
+        },
+        {
+          "leg_no": 2,
+          "match": "Woking - Yeovil",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.19,
+          "model_probability": 0.99,
+          "edge": 0.5753711062034719,
+          "margin": 0.98,
+          "defensive_advantage_value": 0.8,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 3,
+          "match": "Boston Utd - Harrogate",
+          "match_date": "2026-12-29",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.9,
+          "model_probability": 1.0,
+          "edge": 0.5234243128762062,
+          "margin": 1.0,
+          "defensive_advantage_value": 1.2,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 4,
+          "match": "Sutton - Southend",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.83,
+          "model_probability": 1.0,
+          "edge": 0.5037895998869801,
+          "margin": 1.0,
+          "defensive_advantage_value": 2.4,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 5,
+          "match": "Forest Green - Solihull",
+          "match_date": "2026-12-29",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 1.65,
+          "model_probability": 1.0,
+          "edge": 0.45024274309858,
+          "margin": 1.0,
+          "defensive_advantage_value": 0.2,
+          "defensive_advantage_status": "ADVANTAGE"
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261227_140107",
+          "published_at": "2026-12-27T14:01:07",
+          "source_generated_at": "2026-12-27T14:01:02"
+        },
+        {
+          "publication_id": "PUB_20261228_080115",
+          "published_at": "2026-12-28T08:01:15",
+          "source_generated_at": "2026-12-28T08:01:08"
+        }
+      ],
+      "first_published_at": "2026-12-27T14:01:07",
+      "last_published_at": "2026-12-28T08:01:15"
+    },
+    {
+      "lock_id": "20261228_080019_P1_TOP3_cc9d197a",
+      "locked_at": "2026-12-28 08:00:27",
+      "source_run": "20261228_080019",
+      "league": "P1",
+      "variant": "TOP3",
+      "combined_odds": 4.416192,
+      "status": "UNSETTLED",
+      "profit_1u": null,
+      "won_legs": 0,
+      "lost_legs": 0,
+      "legs_count": 3,
+      "legs": [
+        {
+          "leg_no": 1,
+          "match": "Gil Vicente - Arouca",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "HOME",
+          "odds": 2.04,
+          "model_probability": 1.0,
+          "edge": 0.5457635654034999,
+          "margin": 1.0,
+          "defensive_advantage_value": 0.6,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 2,
+          "match": "Maritimo - Sp Braga",
+          "match_date": "2026-12-28",
+          "market": "1X2",
+          "choice": "AWAY",
+          "odds": 1.64,
+          "model_probability": 1.0,
+          "edge": 0.4357211149518276,
+          "margin": 1.0,
+          "defensive_advantage_value": 0.2,
+          "defensive_advantage_status": "ADVANTAGE"
+        },
+        {
+          "leg_no": 3,
+          "match": "Porto - Nacional",
+          "match_date": "2026-12-28",
+          "market": "TOTAL_25",
+          "choice": "OVER_2_5",
+          "odds": 1.32,
+          "model_probability": 1.0,
+          "edge": 0.2953020134228188,
+          "margin": 1.0,
+          "defensive_advantage_value": null,
+          "defensive_advantage_status": "NOT_APPLICABLE"
+        }
+      ],
+      "publications": [
+        {
+          "publication_id": "PUB_20261228_080115",
+          "published_at": "2026-12-28T08:01:15",
+          "source_generated_at": "2026-12-28T08:01:08"
+        }
+      ],
+      "first_published_at": "2026-12-28T08:01:15",
+      "last_published_at": "2026-12-28T08:01:15"
+    },
+    {
       "lock_id": "20261225_080039_P1_TOP3_8035f34b",
       "locked_at": "2026-12-25 08:00:55",
       "source_run": "20261225_080039",
@@ -13946,234 +14284,6 @@
           "margin": 1.0,
           "defensive_advantage_value": -0.2,
           "defensive_advantage_status": "NO_ADVANTAGE"
-        }
-      ],
-      "publications": [
-        {
-          "publication_id": "PUB_20261227_140107",
-          "published_at": "2026-12-27T14:01:07",
-          "source_generated_at": "2026-12-27T14:01:02"
-        }
-      ],
-      "first_published_at": "2026-12-27T14:01:07",
-      "last_published_at": "2026-12-27T14:01:07"
-    },
-    {
-      "lock_id": "20261227_140016_EC_TOP3_51bee27e",
-      "locked_at": "2026-12-27 14:00:23",
-      "source_run": "20261227_140016",
-      "league": "EC",
-      "variant": "TOP3",
-      "combined_odds": 10.06962,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
-      "legs_count": 3,
-      "legs": [
-        {
-          "leg_no": 1,
-          "match": "Altrincham - Barrow",
-          "match_date": "2026-12-28",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 2.42,
-          "model_probability": 1.0,
-          "edge": 0.6251356725450867,
-          "margin": 1.0,
-          "defensive_advantage_value": 0.0,
-          "defensive_advantage_status": "NO_ADVANTAGE"
-        },
-        {
-          "leg_no": 2,
-          "match": "Woking - Yeovil",
-          "match_date": "2026-12-28",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 2.19,
-          "model_probability": 0.99,
-          "edge": 0.5753711062034719,
-          "margin": 0.98,
-          "defensive_advantage_value": 0.8,
-          "defensive_advantage_status": "ADVANTAGE"
-        },
-        {
-          "leg_no": 3,
-          "match": "Boston Utd - Harrogate",
-          "match_date": "2026-12-29",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 1.9,
-          "model_probability": 1.0,
-          "edge": 0.5234243128762062,
-          "margin": 1.0,
-          "defensive_advantage_value": 1.2,
-          "defensive_advantage_status": "ADVANTAGE"
-        }
-      ],
-      "publications": [
-        {
-          "publication_id": "PUB_20261227_140107",
-          "published_at": "2026-12-27T14:01:07",
-          "source_generated_at": "2026-12-27T14:01:02"
-        }
-      ],
-      "first_published_at": "2026-12-27T14:01:07",
-      "last_published_at": "2026-12-27T14:01:07"
-    },
-    {
-      "lock_id": "20261227_140016_EC_TOP4_e84a95af",
-      "locked_at": "2026-12-27 14:00:23",
-      "source_run": "20261227_140016",
-      "league": "EC",
-      "variant": "TOP4",
-      "combined_odds": 18.4274046,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
-      "legs_count": 4,
-      "legs": [
-        {
-          "leg_no": 1,
-          "match": "Altrincham - Barrow",
-          "match_date": "2026-12-28",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 2.42,
-          "model_probability": 1.0,
-          "edge": 0.6251356725450867,
-          "margin": 1.0,
-          "defensive_advantage_value": 0.0,
-          "defensive_advantage_status": "NO_ADVANTAGE"
-        },
-        {
-          "leg_no": 2,
-          "match": "Woking - Yeovil",
-          "match_date": "2026-12-28",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 2.19,
-          "model_probability": 0.99,
-          "edge": 0.5753711062034719,
-          "margin": 0.98,
-          "defensive_advantage_value": 0.8,
-          "defensive_advantage_status": "ADVANTAGE"
-        },
-        {
-          "leg_no": 3,
-          "match": "Boston Utd - Harrogate",
-          "match_date": "2026-12-29",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 1.9,
-          "model_probability": 1.0,
-          "edge": 0.5234243128762062,
-          "margin": 1.0,
-          "defensive_advantage_value": 1.2,
-          "defensive_advantage_status": "ADVANTAGE"
-        },
-        {
-          "leg_no": 4,
-          "match": "Sutton - Southend",
-          "match_date": "2026-12-28",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 1.83,
-          "model_probability": 1.0,
-          "edge": 0.5037895998869801,
-          "margin": 1.0,
-          "defensive_advantage_value": 2.4,
-          "defensive_advantage_status": "ADVANTAGE"
-        }
-      ],
-      "publications": [
-        {
-          "publication_id": "PUB_20261227_140107",
-          "published_at": "2026-12-27T14:01:07",
-          "source_generated_at": "2026-12-27T14:01:02"
-        }
-      ],
-      "first_published_at": "2026-12-27T14:01:07",
-      "last_published_at": "2026-12-27T14:01:07"
-    },
-    {
-      "lock_id": "20261227_140016_EC_TOP5_5e9d9c0c",
-      "locked_at": "2026-12-27 14:00:23",
-      "source_run": "20261227_140016",
-      "league": "EC",
-      "variant": "TOP5",
-      "combined_odds": 30.40521759,
-      "status": "UNSETTLED",
-      "profit_1u": null,
-      "won_legs": 0,
-      "lost_legs": 0,
-      "legs_count": 5,
-      "legs": [
-        {
-          "leg_no": 1,
-          "match": "Altrincham - Barrow",
-          "match_date": "2026-12-28",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 2.42,
-          "model_probability": 1.0,
-          "edge": 0.6251356725450867,
-          "margin": 1.0,
-          "defensive_advantage_value": 0.0,
-          "defensive_advantage_status": "NO_ADVANTAGE"
-        },
-        {
-          "leg_no": 2,
-          "match": "Woking - Yeovil",
-          "match_date": "2026-12-28",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 2.19,
-          "model_probability": 0.99,
-          "edge": 0.5753711062034719,
-          "margin": 0.98,
-          "defensive_advantage_value": 0.8,
-          "defensive_advantage_status": "ADVANTAGE"
-        },
-        {
-          "leg_no": 3,
-          "match": "Boston Utd - Harrogate",
-          "match_date": "2026-12-29",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 1.9,
-          "model_probability": 1.0,
-          "edge": 0.5234243128762062,
-          "margin": 1.0,
-          "defensive_advantage_value": 1.2,
-          "defensive_advantage_status": "ADVANTAGE"
-        },
-        {
-          "leg_no": 4,
-          "match": "Sutton - Southend",
-          "match_date": "2026-12-28",
-          "market": "1X2",
-          "choice": "AWAY",
-          "odds": 1.83,
-          "model_probability": 1.0,
-          "edge": 0.5037895998869801,
-          "margin": 1.0,
-          "defensive_advantage_value": 2.4,
-          "defensive_advantage_status": "ADVANTAGE"
-        },
-        {
-          "leg_no": 5,
-          "match": "Forest Green - Solihull",
-          "match_date": "2026-12-29",
-          "market": "1X2",
-          "choice": "HOME",
-          "odds": 1.65,
-          "model_probability": 1.0,
-          "edge": 0.45024274309858,
-          "margin": 1.0,
-          "defensive_advantage_value": 0.2,
-          "defensive_advantage_status": "ADVANTAGE"
         }
       ],
       "publications": [
